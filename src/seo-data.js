@@ -243,6 +243,7 @@ export const GUIDE_FOR = {
   "لكزس|LX": "used-lexus-lx-buying-guide",
   "لاند روفر|رينج روفر": "used-range-rover-buying-guide",
   "مرسيدس|الفئة S": "used-mercedes-s-class-buying-guide",
+  "مرسيدس|الفئة E": "used-mercedes-e-class-buying-guide",
 };
 
 // A short market summary for make, model and city pages, built from the live
