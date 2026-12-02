@@ -244,6 +244,7 @@ export const GUIDE_FOR = {
   "لاند روفر|رينج روفر": "used-range-rover-buying-guide",
   "مرسيدس|الفئة S": "used-mercedes-s-class-buying-guide",
   "مرسيدس|الفئة E": "used-mercedes-e-class-buying-guide",
+  "جي إم سي|سييرا": "used-gmc-sierra-buying-guide",
 };
 
 // A short market summary for make, model and city pages, built from the live

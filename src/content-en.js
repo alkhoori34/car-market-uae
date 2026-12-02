@@ -338,6 +338,62 @@ export const INFO_PAGES_EN = {
 };
 
 export const ARTICLES_EN = {
+  "used-gmc-sierra-buying-guide": {
+    title: "Used GMC Sierra for sale in the UAE: buying guide and prices, 2007 to 2025",
+    description: "Buying a used GMC Sierra in the UAE? Generations since 2007, lifter and 8-speed gearbox issues, the 6.2 V8 recall, what to check, and Sierra prices on CarsUAE now.",
+    body: [
+      ["p", "The GMC Sierra is one of the most traded pickups in the UAE: for work, desert trips, towing a boat or caravan, or simply a big, strong daily truck. On CarsUAE it is the most listed pickup right now. But a used Sierra varies a lot by generation, engine and gearbox, and there are known issues worth knowing before you pay. This guide covers the generations you will find, the known problems, what to check and current prices on our site."],
+      ["h2", "1. Which generation will you find?"],
+      ["ul", [
+        "GMT900 (2007 to 2013 models): the cheapest Sierra on the market. 5.3 and 6.2 litre V8s, with a 6-speed automatic on most later trucks. Simple, with parts easy to find, but these trucks are old now.",
+        "K2XX (2014 to 2018 models): new EcoTec3 engines and a front-end and lighting update for 2016. The 8-speed automatic arrived on the 6.2 during the 2015 model year and spread from 2016; others kept the 6-speed. The Denali gained Magnetic Ride Control in 2015.",
+        "Fourth generation T1XX (from the 2019 model): bigger and newer, launched with the off-road AT4. The 10-speed automatic spread from 2020. A major 2022 update changed the front end, cabin and screens and added the AT4X and Denali Ultimate.",
+      ]],
+      ["tip", "\"Sierra\" in an ad can mean the regular 1500 or the heavy-duty 2500HD and 3500HD. Heavy-duty trucks price and run differently, so ask the seller and check the registration and VIN."],
+      ["h2", "2. Lifter problems on the 5.3 and 6.2 V8"],
+      ["p", "The best-known issue on GM V8s. These engines shut off some cylinders under light load to save fuel (AFM on older engines, DFM on the L84 from 2019). GM itself issued service bulletins about lifter failures on 2007–2013 and 2014–2018 Sierra and Silverado trucks, and on some 2020–2022 trucks depending on build date."],
+      ["ul", [
+        "Symptoms: ticking from the engine, rough idle, or a check-engine light with a misfire code.",
+        "Not every truck will fail, but the repair is costly because the engine has to be opened.",
+        "Ask whether the lifters were already replaced, and ask for the invoice if so.",
+      ]],
+      ["h2", "3. The 8-speed gearbox and the 6.2 recall"],
+      ["ul", [
+        "8-speed automatic (roughly 2015 to 2019): many owners reported shudder and harsh shifts, especially between 25 and 80 km/h. GM issued service bulletins, mostly switching to a new transmission fluid, and there is a US class action over this gearbox. Test it well in traffic and at medium speed.",
+        "6.2 V8 (L87) recall: in 2025 GM recalled 2021–2024 Sierra 1500, Yukon, Silverado and Tahoe models with the 6.2 over manufacturing defects in the crankshaft or connecting rods that can cause engine failure. The dealer inspects the engine and repairs or replaces it if needed.",
+      ]],
+      ["tip", "Buying a 2021–2024 Sierra with the 6.2? Call the dealer with the VIN and ask whether the recall was done. If not, make it a condition of the sale."],
+      ["cta", { text: "Have the VIN? Check it free for model year, country of manufacture and recalls where available.", href: "/vin-check", label: "VIN check" }],
+      ["h2", "4. GCC or imported?"],
+      ["p", "Most Sierras listed on our site are GCC spec: 37 of 54. There are 5 US imports, a few from Canada and elsewhere, and 10 where the seller did not state the specs. GCC trucks are built for our heat and usually have dealer history here. An imported pickup may have done heavy work or been in an accident or flood abroad, so check its history before a clean look wins you over."],
+      ["cta", { text: "Want the details and how to confirm a car's specs?", href: "/blog/gcc-vs-american-specs", label: "GCC or imported?" }],
+      ["h2", "5. Quick pickup checklist before you buy"],
+      ["ol", [
+        "Start the engine cold and listen: ask about any steady ticking (lifters).",
+        "Test the gearbox in traffic and at 40 to 80 km/h, feeling for shudder or harsh shifts.",
+        "Look at the bed: deep scratches, dents or signs of heavy loads mean the truck has worked.",
+        "Check the tow hitch and wiring: heavy towing wears the gearbox and brakes faster.",
+        "On 4x4 trucks, try 4H and 4L and make sure the lights come on and go off correctly.",
+        "Look underneath: frame rust, oil leaks, or lots of sand from desert driving.",
+        "Run the AC at full cold for ten minutes and test the screen and cameras.",
+        "Ask for the service history and have a garage check the engine and read stored codes.",
+      ]],
+      ["h2", "6. GMC Sierra prices on CarsUAE now"],
+      ["p", "These are real numbers from 54 Sierra ads on our site today. They are asking prices, not final sale prices:"],
+      ["ul", [
+        "The median across all ads is about AED 62,000, and the middle half sit between about AED 46,000 and 94,000.",
+        "2013 and older (GMT900): 10 trucks, AED 18,500 to 55,000, median about 31,500.",
+        "2014 to 2018 (K2XX): 21 trucks, the biggest group, AED 37,000 to 85,000, median about 59,000.",
+        "2019 to 2021 (fourth generation before the update): 13 trucks, mostly AED 85,000 to 95,000, median about 90,000.",
+        "2022 and newer (after the update): 10 trucks, AED 94,000 to 255,000, median about 137,000.",
+      ]],
+      ["p", "So with around AED 60,000 you will find good 2014–2018 options, but check the lifters and gearbox. If you can reach AED 90,000, you enter the fourth generation. Prices within the same year vary a lot by trim (SLE, SLT, AT4, Denali), engine and mileage."],
+      ["tip", "If a Sierra is far cheaper than others of the same year and trim, ask why before you transfer any deposit: a rebuilt engine, an accident, or a truck that did heavy work."],
+      ["cta", { text: "Browse every GMC Sierra listed now and contact the seller directly.", href: "/used-cars/gmc/سييرا", label: "Sierra for sale" }],
+      ["h2", "Bottom line"],
+      ["p", "The Sierra is a strong, comfortable pickup and worth it, but choose the generation for your budget and check three things in particular: engine noise (lifters), gearbox smoothness, and whether recalls were done. With a service history, a long test drive and a garage check before you pay, you can buy with confidence."],
+    ],
+  },
   "used-mercedes-e-class-buying-guide": {
     title: "Used Mercedes E-Class for sale in the UAE: buying guide and prices, 2010 to 2023",
     description: "Buying a used Mercedes E-Class in the UAE? W212 vs W213, known gearbox, engine-mount and suspension issues, what to check, and E-Class prices on CarsUAE now.",
