@@ -338,6 +338,75 @@ export const INFO_PAGES_EN = {
 };
 
 export const ARTICLES_EN = {
+  "used-land-rover-defender-buying-guide": {
+    title: "Used Land Rover Defender for sale in the UAE: buying guide and prices, 2020 to 2026",
+    description: "Buying a used Land Rover Defender in the UAE? 90 vs 110 vs 130, the engines, known faults and recalls, what to check before you pay, and Defender prices on CarsUAE now.",
+    body: [
+      ["p", "The new Defender has become one of the most wanted 4x4s in the UAE: it looks different, it goes off-road and it is comfortable on the road. On CarsUAE it is the second most listed Land Rover after the Range Rover. A used one is still expensive, though, and it has some well-known electronic faults you should know about before you pay. This guide covers the versions, the known problems, what to check and current prices on our site."],
+
+      ["h2", "1. Old or new Defender?"],
+      ["ul", [
+        "The classic Defender (until about 2016): the old boxy truck. Simple and strong off-road, but without modern comfort. Its best-known problems are chassis rust (the rear crossmember first) and water leaking into the cabin around the windscreen and roof.",
+        "The new Defender L663 (from model year 2020): revealed in September 2019 and a completely different car, with an aluminium body, air suspension on most versions and modern screens and tech. Most of our listings are this one.",
+      ]],
+      ["p", "So a «used Defender» in our market today usually means the L663. Of the 40 Defenders listed with us, only one is a 2016; the rest are 2020 or newer."],
+
+      ["h2", "2. 90, 110 or 130?"],
+      ["ul", [
+        "Defender 90: three doors, shorter and lighter off-road, but tighter access to the rear seats and boot.",
+        "Defender 110: five doors and the most common. Five seats or seven (5+2).",
+        "Defender 130: the longest, with eight seats, launched in the second half of 2022. Good for big families, but its length makes parking and some desert tracks harder.",
+      ]],
+      ["p", "Most engines in our market are petrol: a 2.0-litre four-cylinder turbo (P300), a 3.0-litre six-cylinder mild hybrid (P400), a 5.0-litre V8 in the stronger versions and the sporty Octa at the top. Diesels are common in Europe but rare here."],
+      ["tip", "Don't trust the badge on the back to tell you the engine. Ask the dealer with the VIN or check the dealer's spec sheet."],
+
+      ["h2", "3. Known faults on the new Defender"],
+      ["p", "The L663 does better than other Land Rovers in British reliability surveys, but the brand itself ranks at the bottom, and most owner complaints are electronic. These are the issues owners and specialist reviews mention most:"],
+      ["ul", [
+        "Electrics and mild hybrid: a warning light for the belt-integrated starter-generator (BSIG) or a 48V battery that doesn't charge.",
+        "Gearbox: on some cars a control-module fault let the car drop back into P after selecting D, plus jerky pull-away from a stop.",
+        "Air suspension: «Suspension Fault» messages or a failed compressor. Some are fixed by a software update, some need parts.",
+        "Engine: cases of failed injectors, starter motors or turbos, a cracked intake manifold, and oil leaks from the plastic oil filter housing on some six-cylinder engines.",
+        "Screen and electronics: the screen going black, steering-wheel buttons not responding and dead key fobs.",
+        "Body and interior: cracked windscreens, noises from doors and speakers, and clunks from the front control arms on rough roads.",
+      ]],
+
+      ["h2", "4. Recalls and the VIN"],
+      ["p", "Land Rover has issued several recalls on the new Defender, including the water pump pulley belt, exhaust downpipe fixings, the front seat belt pretensioner tube, the oil filter housing and anti-theft security updates. In the US there is also a recall for 2020 and 2021 six-cylinder models because the engine control module could switch off while driving."],
+      ["p", "The easiest check: give the VIN to a Land Rover dealer in the UAE and ask whether any campaigns are open and whether they were done. Recall work is free. If the car came from the US, our VIN check can also show recalls."],
+      ["cta", { text: "Have the VIN? Check it for free to see the model year, country of manufacture and recalls where available.", href: "/vin-check", label: "VIN check" }],
+
+      ["h2", "5. What to check before you buy"],
+      ["ol", [
+        "Start the car cold and look at the dashboard: any warning light (battery, suspension or engine) needs an answer.",
+        "Test the suspension: raise it to off-road height and lower it to access height, and check it moves smoothly. Look at the parked car to see if it leans to one side.",
+        "Test the gearbox: shift between D and R a few times and pull away both gently and hard. Watch for any drop into P or judder.",
+        "Try all the electronics: the screen, 360 cameras, air conditioning, seats and both keys.",
+        "Look under the car for off-road damage, sand and water marks, and around the engine for oil leaks.",
+        "Ask for the dealer service history and whether warranty or a service contract remains, which matters a lot at this price.",
+        "Have it inspected at the dealer or a Land Rover specialist, including a computer scan with dealer equipment.",
+      ]],
+      ["tip", "The Defender is a desert car and many go dune bashing. If the seller says it never went off-road but the underside is scratched and dented, believe what you see, not what you hear."],
+
+      ["h2", "6. GCC or imported?"],
+      ["p", "Most Defenders listed with us are GCC spec: 24 of 40, with 6 American, 3 European and the rest unstated or from other markets. GCC cars are built for our heat, their history is usually with the local dealer, and many still have warranty because the model is new. An import may be cheaper, but check why it was sold abroad, whether it had an accident or flood damage, and whether the warranty covers it here."],
+      ["cta", { text: "Want the full difference and how to check the specs?", href: "/blog/gcc-vs-american-specs", label: "GCC or imported?" }],
+
+      ["h2", "7. Defender prices on CarsUAE now"],
+      ["p", "These are real numbers from the Defender ads on our site today, 40 cars with a clear price. They are asking prices, not final sale prices:"],
+      ["ul", [
+        "The median across all ads is about AED 253,000.",
+        "2020 to 2022 models: 15 cars, mostly between AED 169,000 and 203,000, median about 188,000.",
+        "2023 and newer: 23 cars, mostly between AED 264,000 and 335,000, median about 288,000.",
+      ]],
+      ["p", "The gap between the two groups is about AED 100,000 at the median. Price depends a lot on the engine (a V8 costs far more than the four-cylinder), the body (90, 110 or 130) and whether warranty remains."],
+      ["tip", "If a Defender is far cheaper than others of the same year and mileage, ask why before you transfer any deposit."],
+      ["cta", { text: "Browse all Defenders listed now and contact the seller directly.", href: "/used-cars/land-rover/ديفندر", label: "Defenders for sale" }],
+
+      ["h2", "Summary"],
+      ["p", "With a budget of about AED 170,000 to 200,000, a 2020 to 2022 Defender gives you the same look and off-road ability, but check the electrics, suspension and gearbox carefully and ask for the dealer history. If you want newer with warranty, 2023 and later models start from about AED 260,000 on our site. Either way: a long test drive, a specialist inspection and a recall check with the VIN before you pay."],
+    ],
+  },
   "used-lexus-ls-buying-guide": {
     title: "Used Lexus LS for sale in the UAE: buying guide and prices, LS 430 to LS 500",
     description: "Buying a used Lexus LS in the UAE? LS 430 vs LS 460 vs LS 500, the known recalls, what to check in the suspension and engine, and prices of LS cars on CarsUAE now.",
