@@ -1,0 +1,43 @@
+{
+  "packageId": "net.carsuae.app",
+  "host": "carsuae.net",
+  "name": "CarsUAE - سيارات مستعملة",
+  "launcherName": "CarsUAE",
+  "display": "standalone",
+  "themeColor": "#1D4ED8",
+  "themeColorDark": "#1D4ED8",
+  "navigationColor": "#FFFFFF",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#FFFFFF",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#FFFFFF",
+  "enableNotifications": false,
+  "startUrl": "/?s=app",
+  "iconUrl": "https://carsuae.net/icon-512.png",
+  "maskableIconUrl": "https://carsuae.net/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./carsuae-upload.keystore",
+    "alias": "carsuae"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://carsuae.net/site.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://carsuae.net/",
+  "minSdkVersion": 24,
+  "orientation": "portrait",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "appVersion": "1.0.0"
+}
