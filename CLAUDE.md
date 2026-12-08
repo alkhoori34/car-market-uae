@@ -85,7 +85,11 @@ helpers at the bottom: `ListingCard`, `ChipRow`, `Chip`, `ComboBox`, `Field`,
   (dismiss resets `reports_count`), dealers, and visitor stats.
 - **Views & visitors:** the app calls RPC `track_visit(path, source,
   listing_id)` once per page per tab (admins skipped via localStorage
-  `cm_admin`); it inserts into `visits` and bumps `listings.views`. Admin
+  `cm_admin`); it inserts into `visits` and bumps `listings.views`.
+  Since 2026-12-08 a visit counts only after the page has been visible for
+  3 s (FB/IG apps preload post links in hidden webviews), and `track_visit`
+  drops the same path+source within 30 s. Visits before that date are
+  inflated (Facebook about 2x). Admin
   numbers come from RPC `visit_stats(days)`.
 - **Seller phone is hidden behind «إظهار الرقم»** (owner, 2026-11-25; before
   that it was shown openly): no sign-in needed. The car window shows a masked

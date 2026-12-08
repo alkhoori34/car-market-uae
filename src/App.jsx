@@ -85,16 +85,37 @@ function visitSource() {
 }
 const firstSource = typeof window !== "undefined" ? visitSource() : "direct";
 // One count per page per browser tab; admins are not counted.
+// Counted only after the page has been VISIBLE for 3 s (2026-12-08): the
+// Facebook/Instagram apps preload post links in a hidden webview right after
+// each scheduled post (2–3 "visits" in the same second at :07–:10), which
+// inflated Facebook visits about 2x. A hidden preload never becomes visible.
+const VISIT_DWELL_MS = 3000;
 function trackVisit(client, path, listingId = null) {
   try {
     if (localStorage.getItem("cm_admin") === "1") return;
     // Crawlers and automated browsers are not visitors.
     if (navigator.webdriver || /bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit/i.test(navigator.userAgent || "")) return;
-    const key = "cm_seen:" + path;
-    if (sessionStorage.getItem(key)) return;
-    sessionStorage.setItem(key, "1");
-  } catch { /* storage blocked: still count */ }
-  client.rpc("track_visit", { p_path: path, p_source: firstSource, p_listing: listingId }).then(() => {}, () => {});
+  } catch { /* still count */ }
+  let timer = null;
+  let done = false;
+  const send = () => {
+    if (done) return;
+    done = true;
+    document.removeEventListener("visibilitychange", check);
+    try {
+      const key = "cm_seen:" + path;
+      if (sessionStorage.getItem(key)) return;
+      sessionStorage.setItem(key, "1");
+    } catch { /* storage blocked: still count */ }
+    client.rpc("track_visit", { p_path: path, p_source: firstSource, p_listing: listingId }).then(() => {}, () => {});
+  };
+  function check() {
+    if (done) return;
+    clearTimeout(timer);
+    if (document.visibilityState === "visible" && !document.prerendering) timer = setTimeout(send, VISIT_DWELL_MS);
+  }
+  document.addEventListener("visibilitychange", check);
+  check();
 }
 // Buyer contact clicks (whatsapp / call), once per listing and
 // kind per tab; admins and bots are not counted. Feeds the admin "التواصل" box.

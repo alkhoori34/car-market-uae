@@ -61,3 +61,20 @@ begin
   );
 end $$;
 grant execute on function public.visit_stats(integer) to authenticated;
+
+-- 2026-12-08: skip repeats of the same page+source within 30 s (Facebook/Instagram
+-- app preloads produced 2–3 rows in the same second right after each post).
+create index if not exists visits_path_created_idx on public.visits (path, created_at);
+create or replace function public.track_visit(p_path text, p_source text, p_listing uuid default null)
+returns void language plpgsql security definer set search_path to 'public' as $function$
+declare v_path text := left(coalesce(p_path, '/'), 200);
+begin
+  if exists (select 1 from visits where path = v_path and source = left(coalesce(p_source, 'direct'), 40)
+             and created_at > now() - interval '30 seconds') then
+    return;
+  end if;
+  insert into visits (path, source, listing_id) values (v_path, left(coalesce(p_source, 'direct'), 40), p_listing);
+  if p_listing is not null then
+    update listings set views = views + 1 where id = p_listing;
+  end if;
+end $function$;
