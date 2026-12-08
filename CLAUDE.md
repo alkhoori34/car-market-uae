@@ -213,6 +213,14 @@ helpers at the bottom: `ListingCard`, `ChipRow`, `Chip`, `ComboBox`, `Field`,
   `FEATURE_PAY_PUBLIC = true` in App.jsx, register the webhook
   (`POST /webhook` with the function URL) and add Ziina to the privacy page.
   The owner's Ziina business account is under his cleaning business (901).
+- **Android app on Google Play (TWA, since 2026-12-09, owner's choice):**
+  package `net.carsuae.app`, built with Bubblewrap from `site.webmanifest`
+  (start_url `/?s=app`, so app visits show as source `app`). `public/sw.js`
+  is a minimal service worker (offline page only, no caching of pages/API).
+  `/.well-known/assetlinks.json` is served by the worker (`ASSET_LINKS` in
+  worker/index.js, listed in `run_worker_first`); after the first upload,
+  add Play Console's «App signing key» SHA-256 there too, or the app shows a
+  URL bar. The upload keystore is NOT in the repo (owner keeps it).
 - WhatsApp button on every listing (`waNumber` normalises UAE numbers).
 - Phone OTP is wired to Supabase phone auth (Twilio) but switched off with
   `REQUIRE_PHONE_VERIFICATION = false` until the Twilio compliance profile is

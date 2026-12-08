@@ -17,7 +17,7 @@
       "/used-cars", "/used-cars/*", "/car/*", "/dealer/*",
       "/blog", "/blog/*", "/news", "/news/*", "/new-cars", "/new-cars/*", "/vin-check",
       "/sell", "/faq", "/safety", "/dealers", "/about", "/terms", "/privacy", "/contact",
-      "/sitemap.xml", "/sitemap-latest.xml", "/api/*", "/img/*"
+      "/sitemap.xml", "/sitemap-latest.xml", "/api/*", "/img/*", "/.well-known/assetlinks.json"
     ]
   },
   "vars": {

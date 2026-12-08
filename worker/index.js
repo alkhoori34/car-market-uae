@@ -148,6 +148,17 @@ async function cached(request, ctx, make, env) {
   return res;
 }
 
+const ASSET_LINKS = [{
+  relation: ["delegate_permission/common.handle_all_urls"],
+  target: {
+    namespace: "android_app",
+    package_name: "net.carsuae.app",
+    sha256_cert_fingerprints: [
+      "B7:48:9B:73:CB:B1:7E:82:DC:9D:96:9E:B8:68:08:8A:63:22:8C:8A:86:56:A4:20:FD:50:B9:17:9B:FC:65:BD",
+    ],
+  },
+}];
+
 export default {
   async fetch(request, env, ctx) {
     // api/_lib.js reads the built index.html through this.
@@ -200,6 +211,12 @@ export default {
     if (url.pathname === "/sitemap.xml" || url.pathname === "/sitemap-latest.xml") return cached(request, ctx, () => runNode(sitemap, request, q), env);
     if (url.pathname === "/api/listings") return cached(request, ctx, () => runNode(listings, request, q), env);
     if (url.pathname === "/api/vin") return runNode(vin, request, q);
+    // Google Play app (TWA, since 2026-12-09): proves carsuae.net belongs to the
+    // Android app net.carsuae.app so it opens full screen without a URL bar.
+    // Fingerprints: our upload key + (after the first upload) Play's app-signing key.
+    if (url.pathname === "/.well-known/assetlinks.json") {
+      return new Response(JSON.stringify(ASSET_LINKS), { headers: { "Content-Type": "application/json", "Cache-Control": "public, max-age=3600" } });
+    }
     // Buyer contact clicks (WhatsApp / call / number copied), sent by the app
     // with navigator.sendBeacon: same origin, so the beacon survives the page
     // leaving for wa.me / tel: (cross-origin supabase-js calls were cancelled).
