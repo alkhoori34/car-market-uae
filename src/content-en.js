@@ -338,6 +338,65 @@ export const INFO_PAGES_EN = {
 };
 
 export const ARTICLES_EN = {
+  "used-jeep-wrangler-buying-guide": {
+    title: "Used Jeep Wrangler for sale in the UAE: buying guide and prices, 2010 to 2026",
+    description: "Buying a used Jeep Wrangler in the UAE? JK vs JL, the engines, known faults and recalls, what to check before you pay, and Wrangler prices on CarsUAE now.",
+    body: [
+      ["p", "The Wrangler has its own crowd in the UAE: it goes off-road, the roof and doors come off in winter, and its look barely changes over the years. On CarsUAE it is the most listed Jeep, with more than 30 ads right now. Used Wranglers vary a lot, though: there are two different generations, different engines, and many have been modified and driven hard in the desert. This guide covers the generations, the known problems, what to check and current prices on our site."],
+
+      ["h2", "1. Which generation? JK or JL"],
+      ["ul", [
+        "JK (2007 to 2018): the first generation with a four-door (Unlimited). Until 2011 it had a fairly weak 3.8-litre V6; from model year 2012 it got the much stronger 3.6-litre Pentastar V6 (285 hp) with a five-speed automatic. Early cars had electrical problems, so most advice is to buy 2012 or newer.",
+        "JL (model year 2018 to today): about 90 kg lighter, aluminium doors, an eight-speed automatic and a screen with Apple CarPlay and Android Auto. It comes with the 3.6 V6 or a 2.0-litre four-cylinder turbo (270 hp) with mild hybrid.",
+        "2024 update (facelifted JL): a new front grille, a 12.3-inch screen and standard side curtain airbags for both rows. In the UAE the 2.0 turbo went into Sport and Sahara, the 3.6 stays in the Rubicon, and there is a Rubicon 392 with a 6.4 V8.",
+      ]],
+      ["p", "Note that a 2018 model can be a JK or a JL, because both were sold for a while. The JL has a much newer interior and screen, but the surest way to confirm the generation is the VIN."],
+      ["tip", "Rubicon means the real off-road version: front and rear locking differentials and a lower crawl ratio. If you don't go off-road, a Sahara is more comfortable on the road and usually cheaper."],
+
+      ["h2", "2. Known problems on a used Wrangler"],
+      ["ul", [
+        "«Death wobble»: a violent, sudden shake of the front wheels after hitting a bump or pothole at speed. It usually comes from worn suspension or steering parts, or lift kits and big tyres. Jeep handed out a new steering damper for free on the new Wrangler as its fix.",
+        "Oil leaks from the oil cooler / filter housing: on the 3.6 Pentastar this plastic housing sits on top of the engine and can crack or lose its seals with heat, leaking oil or mixing oil with coolant. It is more common on older engines, and fixing it means removing part of the intake.",
+        "Check-engine light: some owners needed a new oil pump, with code P06DD. Have the inspector read the computer.",
+        "Manual gearbox on the JK: on a manual, check the gear lever for excess play, because a failing shifter bushing can leave you stranded.",
+        "High fuel use, wind noise at speed and a firm ride. That is the Wrangler's nature, not a fault, but you should be fine with it.",
+      ]],
+
+      ["h2", "3. Recalls and the VIN"],
+      ["p", "In the US about 18,000 JL Wranglers from model years 2018 and 2019, built between May and August 2018, were recalled because the front track bar bracket weld could be in the wrong place and separate from the frame, affecting steering. The fix is free at the dealer."],
+      ["p", "To check any car, give the VIN to a Jeep dealer in the UAE and ask whether any campaigns are open and whether they were done. If the car came from the US or Canada, our VIN check can also show recalls."],
+      ["cta", { text: "Have the VIN? Check it for free to see the model year, country of manufacture and recalls where available.", href: "/vin-check", label: "VIN check" }],
+
+      ["h2", "4. What to check before you buy"],
+      ["ol", [
+        "Drive it on a road with bumps at 70–90 km/h and feel the steering: any strong shake or pull to one side needs a suspension check.",
+        "Look underneath: dents in the chassis, axles or fuel tank mean hard off-road use. Look for sand or rust too.",
+        "Ask about modifications: lift, big tyres, bumpers or a winch. Good work does no harm, but cheap work brings steering and gearbox problems and can affect warranty and insurance.",
+        "Open the bonnet and look around the oil filter housing on top of the engine, and under the car where the engine meets the gearbox, for oil.",
+        "Test the 4x4: switch between 2H, 4H and 4L, and on a Rubicon try the locking differentials and the sway-bar disconnect.",
+        "Check the removable roof, its edges and the floor for signs of water, and on a soft top try all the zips and doors.",
+        "Ask for the service history, and have it inspected at the dealer or a garage that knows Jeeps, with a computer scan.",
+      ]],
+      ["tip", "If the Wrangler is lifted with big tyres, ask the seller about the original parts. Sometimes they come with the car, which helps if you want to return it to stock or sell it later."],
+
+      ["h2", "5. GCC or imported?"],
+      ["p", "Most Wranglers listed with us are GCC spec: 21 of 38, plus 6 American, 3 Canadian and one European, with the rest not stating the spec. A GCC car is built for our heat and its history is usually with the dealer here. An import can be cheaper, but find out why it was sold abroad: accident, flood or an insurance write-off."],
+      ["cta", { text: "Want the difference in detail and how to confirm the spec?", href: "/blog/gcc-vs-american-specs", label: "GCC or imported?" }],
+
+      ["h2", "6. Jeep Wrangler prices on CarsUAE now"],
+      ["p", "These are real figures from the Wrangler ads on our site today, 38 cars with a clear price. They are asking prices, not final sale prices:"],
+      ["ul", [
+        "The median across all ads is about AED 55,000.",
+        "2017 and older (JK): 16 cars, mostly between AED 33,000 and 47,000, median about 41,500.",
+        "2018 to 2020: 12 cars, mostly between AED 52,000 and 65,500, median about 63,000.",
+        "2021 to 2023: 7 cars, from AED 65,000 to 140,000, median about 128,000.",
+        "2024 and newer: 3 cars, from AED 128,000 to 230,000.",
+      ]],
+      ["p", "Price depends a lot on the version (Rubicon costs more than Sport and Sahara), the engine, the number of doors, modifications and mileage. The big jump in price starts with 2021 models."],
+      ["tip", "If a Wrangler is much cheaper than others of the same year and mileage, ask why before you transfer any deposit."],
+      ["cta", { text: "Browse every Jeep Wrangler listed now and contact the seller directly.", href: "/used-cars/jeep/رانجلر", label: "Wranglers for sale" }],
+    ],
+  },
   "used-land-rover-defender-buying-guide": {
     title: "Used Land Rover Defender for sale in the UAE: buying guide and prices, 2020 to 2026",
     description: "Buying a used Land Rover Defender in the UAE? 90 vs 110 vs 130, the engines, known faults and recalls, what to check before you pay, and Defender prices on CarsUAE now.",

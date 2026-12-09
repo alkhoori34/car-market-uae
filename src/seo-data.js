@@ -247,6 +247,7 @@ export const GUIDE_FOR = {
   "جي إم سي|سييرا": "used-gmc-sierra-buying-guide",
   "لكزس|LS": "used-lexus-ls-buying-guide",
   "لاند روفر|ديفندر": "used-land-rover-defender-buying-guide",
+  "جيب|رانجلر": "used-jeep-wrangler-buying-guide",
 };
 
 // A short market summary for make, model and city pages, built from the live
