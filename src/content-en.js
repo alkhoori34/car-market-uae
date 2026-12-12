@@ -338,6 +338,66 @@ export const INFO_PAGES_EN = {
 };
 
 export const ARTICLES_EN = {
+  "used-mercedes-g-class-buying-guide": {
+    title: "Used Mercedes G-Class for sale in the UAE: buying guide and prices, 2010 to 2025",
+    description: "Buying a used Mercedes G-Class (G-Wagon) in the UAE? Old vs new generation, known faults, what to check before you pay, and G-Class prices on CarsUAE now.",
+    body: [
+      ["p", "The G-Class, or G-Wagon, needs no introduction in the UAE: a boxy shape that has barely changed in decades and values that fall slowly compared with many luxury cars. On CarsUAE it is the most listed Mercedes SUV, with 25 ads right now. But a 2013 G and a 2025 G differ in more than price: they are different cars. This guide covers the generations, the known problems, what to check and current prices on our site."],
+
+      ["h2", "1. Which generation? Old or new"],
+      ["ul", [
+        "Old generation (W463 up to model year 2018): body-on-frame, a solid front axle and hydraulic steering. Tough and capable off-road, but the ride is firm and the cabin feels dated next to its successor.",
+        "New generation (from model year 2019): almost the same look but an all-new car. Independent double-wishbone front suspension, about 170 kg lighter, slightly longer and wider, a nine-speed 9G-TRONIC automatic, electric steering and two 12.3-inch screens. It keeps three differential locks (front, centre, rear) and a stronger low range.",
+        "New-generation engines: the G 500 / G 550 with a 4.0-litre twin-turbo V8 (about 416 hp), and the AMG G 63 with the same size engine at 577 hp.",
+        "2025 update: the new MBUX system with wireless Apple CarPlay and Android Auto, keyless entry and a 48-volt mild hybrid. The G 63 stays V8, while the regular version moved to a 3.0-litre turbo six (443 hp) instead of the V8.",
+      ]],
+      ["tip", "If you want the look and the name on a tighter budget, the old generation gets you a G for a quarter of the price of a new one or less. If you will drive it every day, though, the difference in ride and cabin is big: test both before you decide."],
+
+      ["h2", "2. Common problems on a used G-Class"],
+      ["ul", [
+        "Oil or coolant leaks: petrol engines can leak oil from the oil cooler or filter housing gaskets, and coolant from the thermostat gasket. Look under the car and around the engine.",
+        "Propshaft: a heavy shudder on the move can point to a worn propshaft.",
+        "Differentials and locks: locks left unused for years can seize. Try all of them and ask when the diff oil was last changed.",
+        "Suspension and steering: broken rear springs, especially on cars used off-road; the old generation's steering box is known to leak; wheel bearings wear with mileage.",
+        "Rust and sunroof: check the tailgate, around the rear lights and underneath, and test the sunroof, since a failed seal lets water in at the front of the headliner.",
+        "7G-TRONIC gearbox on the old generation: a failed speed sensor can cause random shifts or no shifting.",
+        "Costly upkeep: AMG parts and engine or gearbox repairs are expensive, so a cheap car with no service history can cost more than the price gap.",
+      ]],
+
+      ["h2", "3. Recalls and the VIN"],
+      ["p", "In the US about 2,400 model-year 2019 G 550 and G 63 cars were recalled because the front door wiring harnesses might be routed wrongly and get damaged as the doors open and close, which can affect the side airbags and automatic unlocking after a crash. The fix is free at the dealer."],
+      ["p", "For any car you are considering, take the VIN and ask a Mercedes dealer in the UAE whether any campaigns are open and whether they were done, and ask for the dealer service record. If the car is a US or Canadian import, you can see recalls in our VIN check."],
+      ["cta", { text: "Have the VIN? Check it for free and see the model year, country of manufacture and recalls where available.", href: "/vin-check", label: "VIN check" }],
+
+      ["h2", "4. What to check before you buy"],
+      ["ol", [
+        "Confirm the real generation and model year with the VIN: many older cars are fitted with a G 63 kit or a new-generation face and advertised as newer.",
+        "Drive at different speeds and feel for any shudder, pulling or knocking over bumps.",
+        "Try all three differential locks and the low range, and make sure the warning lights come on and go off properly.",
+        "Look underneath for hits to the frame or differentials, sand, rust or oil leaks.",
+        "Test all the electrics: screens, cameras, windows, sunroof, and the air conditioning at midday.",
+        "Ask for the service history and have it inspected at the dealer or a Mercedes specialist with a computer scan.",
+      ]],
+      ["tip", "The G-Class holds its value, so don't rush. If the seller pushes you to transfer a deposit before an inspection, that is a reason to stop."],
+      ["cta", { text: "Want the full step-by-step inspection list?", href: "/blog/used-car-inspection-checklist", label: "Used car inspection checklist" }],
+
+      ["h2", "5. GCC or imported?"],
+      ["p", "Of the 25 G-Class cars listed on our site, 15 are GCC spec, 2 European, 2 Korean, one other spec, and the rest did not state the spec. GCC cars are built for our heat and their history is usually with the local dealer. Imports can be cheaper, but ask why the car was sold abroad and check that warranty and dealer service cover it."],
+
+      ["h2", "6. Mercedes G-Class prices on CarsUAE now"],
+      ["p", "These are real figures from 25 G-Class ads listed on our site today. They are asking prices, not final sale prices:"],
+      ["ul", [
+        "The median across all ads is about AED 339,000.",
+        "Old generation (2010 to 2016 models): 6 cars, from AED 120,000 to 199,000, median about 130,000.",
+        "New generation (2019 to 2022 models): 12 cars, from AED 298,000 to 498,000, median about 337,000.",
+        "2024 and 2025 models: 5 cars, from AED 635,000 to 945,000, median about 765,000.",
+        "There are also two brand-new 2027 cars with zero kilometres at about AED 1,200,000 and above.",
+      ]],
+      ["p", "Note the big jump between the generations: the cheapest 2019 G on our site costs more than twice the old-generation median. Price also depends heavily on the version (a G 63 costs more than a G 500), mileage, spec and options."],
+      ["tip", "If you find a new-generation G priced close to an old one, ask why before anything else: accident, flood, false mileage, or an older car in disguise."],
+      ["cta", { text: "Browse every Mercedes G-Class listed now and contact the seller directly.", href: "/used-cars/mercedes-benz/الفئة-g", label: "Mercedes G-Class for sale" }],
+    ],
+  },
   "used-jeep-wrangler-buying-guide": {
     title: "Used Jeep Wrangler for sale in the UAE: buying guide and prices, 2010 to 2026",
     description: "Buying a used Jeep Wrangler in the UAE? JK vs JL, the engines, known faults and recalls, what to check before you pay, and Wrangler prices on CarsUAE now.",

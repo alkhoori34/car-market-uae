@@ -248,6 +248,7 @@ export const GUIDE_FOR = {
   "لكزس|LS": "used-lexus-ls-buying-guide",
   "لاند روفر|ديفندر": "used-land-rover-defender-buying-guide",
   "جيب|رانجلر": "used-jeep-wrangler-buying-guide",
+  "مرسيدس|الفئة G": "used-mercedes-g-class-buying-guide",
 };
 
 // A short market summary for make, model and city pages, built from the live
