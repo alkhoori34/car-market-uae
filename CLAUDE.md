@@ -221,6 +221,12 @@ helpers at the bottom: `ListingCard`, `ChipRow`, `Chip`, `ComboBox`, `Field`,
   worker/index.js, listed in `run_worker_first`); after the first upload,
   add Play Console's «App signing key» SHA-256 there too, or the app shows a
   URL bar. The upload keystore is NOT in the repo (owner keeps it).
+- **Instagram link-in-bio page `/ig` (since 2026-12-13, owner's push for more
+  visits):** `api/ig.js`, standalone HTML (no React), noindex, cached 60 s:
+  the last 40 live cars with `social_posted_at`, newest first, each linking to
+  `/car/<id>?s=ig_bio` (source `ig_bio`). The Instagram bio should link to
+  `carsuae.net/ig`. Facebook reels also get a first comment with the car link
+  (`?utm_source=facebook&utm_medium=comment`), because reel captions can't be tapped.
 - WhatsApp button on every listing (`waNumber` normalises UAE numbers).
 - Phone OTP is wired to Supabase phone auth (Twilio) but switched off with
   `REQUIRE_PHONE_VERIFICATION = false` until the Twilio compliance profile is

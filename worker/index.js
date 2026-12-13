@@ -10,6 +10,7 @@ import page from "../api/page.js";
 import sitemap from "../api/sitemap.js";
 import vin from "../api/vin.js";
 import listings from "../api/listings.js";
+import ig from "../api/ig.js";
 
 // Paths rendered on the server (same list as the vercel.json rewrites).
 const PAGE_EXACT = new Set([
@@ -209,6 +210,8 @@ export default {
     }
 
     if (url.pathname === "/sitemap.xml" || url.pathname === "/sitemap-latest.xml") return cached(request, ctx, () => runNode(sitemap, request, q), env);
+    // Instagram "link in bio" page (api/ig.js).
+    if (url.pathname === "/ig" || url.pathname === "/ig/") return cached(request, ctx, () => runNode(ig, request, q), env);
     if (url.pathname === "/api/listings") return cached(request, ctx, () => runNode(listings, request, q), env);
     if (url.pathname === "/api/vin") return runNode(vin, request, q);
     // Google Play app (TWA, since 2026-12-09): proves carsuae.net belongs to the

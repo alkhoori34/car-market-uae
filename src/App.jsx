@@ -1911,7 +1911,7 @@ export default function CarMarket() {
             {stats && (() => {
               const days = (stats.by_day || []).slice(-14);
               const peak = Math.max(1, ...days.map((d) => d.n));
-              const srcName = { direct: "مباشر", instagram: "إنستقرام", facebook: "فيسبوك", google: "قوقل", whatsapp: "واتساب", tiktok: "تيك توك", search: "محركات بحث" };
+              const srcName = { direct: "مباشر", instagram: "إنستقرام", facebook: "فيسبوك", google: "قوقل", whatsapp: "واتساب", tiktok: "تيك توك", search: "محركات بحث", ig_bio: "رابط بايو إنستقرام", fb_comment: "تعليق فيسبوك" };
               return (
                 <section className="cm-card-solid rounded-xl p-4 mb-4">
                   <div className="flex items-baseline justify-between gap-2 mb-3">
