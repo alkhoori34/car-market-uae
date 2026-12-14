@@ -338,6 +338,64 @@ export const INFO_PAGES_EN = {
 };
 
 export const ARTICLES_EN = {
+  "used-ford-f150-buying-guide": {
+    title: "Used Ford F-150 for sale in the UAE: buying guide and prices, 2012 to 2025",
+    description: "Buying a used Ford F-150 in the UAE? The generations, known faults and recalls, what to check before you pay, and F-150 prices on CarsUAE right now.",
+    body: [
+      ["p", "The Ford F-150 is one of the most common pickups in the UAE: for work, for the desert, and as a daily car for many people. On CarsUAE it is the most listed Ford, with 22 ads right now. But the F-150 is not one truck: there are several generations, engines and gearboxes, each with points to watch. This guide covers the generations you will find, the known problems, what to check and current prices on our site."],
+
+      ["h2", "1. Which generation will you find?"],
+      ["ul", [
+        "12th generation (model years 2009 to 2014): V8 engines of several sizes and a turbocharged EcoBoost V6. Simple and cheap now, but most have high mileage.",
+        "13th generation (model years 2015 to 2020): the big change was an aluminium body instead of steel, making the truck lighter. From 2017 the 10-speed automatic started replacing the 6-speed. This is the generation most listed on our site.",
+        "14th generation (from model year 2021): a newer cabin and screens, and a PowerBoost hybrid that pairs the 3.5 EcoBoost with an electric motor. The 5.0-litre V8 is still offered, and the Raptor is the off-road performance version.",
+      ]],
+      ["tip", "Before comparing prices, know the engine: 5.0 V8, 3.5 EcoBoost or 2.7 EcoBoost. The same model year can differ a lot in price and upkeep by engine and trim (XL, XLT, Lariat, Platinum, Raptor)."],
+
+      ["h2", "2. Common problems in a used F-150"],
+      ["ul", [
+        "Rattle at start-up: for 2017 to 2020 trucks with the 3.5 EcoBoost, Ford issued a service bulletin about cam phaser noise at start-up after the truck has sat for a long time, or a knock at idle. Start it cold and listen carefully.",
+        "Coolant leaks and overheating: the 2017 3.5 EcoBoost is known for coolant leaks and overheating. In UAE heat, do not overlook this.",
+        "Transmission: the 2013 6-speed has complaints of slipping and sudden downshifts, and newer generations also have complaints of harsh shifts or slipping. Watch for hard jolts or delayed shifts.",
+        "Electrics: the 2016 model year has complaints about the screen, sensors and rear camera.",
+        "4x4: on the newest generation there are complaints of four-wheel drive engaging late or not at all. Test it yourself before buying.",
+      ]],
+
+      ["h2", "3. Recalls and the VIN"],
+      ["p", "In the US, Ford recalled about 1.4 million 2015 to 2017 F-150s with the 6-speed automatic, because the transmission can drop into second gear unexpectedly, which can make the rear tyres slip and cause a loss of control. The fix is free: a software update, and a part replacement if it has already failed. There is also a recall on some 2021 to 2023 trucks for rear axle bolts."],
+      ["p", "For any truck you are considering, take the VIN and ask a Ford dealer in the UAE whether open campaigns exist and were done. If the truck came from the US or Canada, you can see recalls with our VIN check."],
+      ["cta", { text: "Have the VIN? Check it free to see the model year, country of build and recalls where available.", href: "/vin-check", label: "VIN check" }],
+
+      ["h2", "4. What to check before you buy"],
+      ["ol", [
+        "Start the engine cold (ask the seller not to start it before you arrive) and listen to the first seconds: any rattle or knock needs an answer.",
+        "Look under the truck and around the engine: oil or coolant leaks, and chassis damage from desert driving.",
+        "Drive it in traffic and on the highway and feel every shift: no jolts, no slipping, no sudden downshifts.",
+        "Test four-wheel drive (4H and 4L) and check the lights come on and go off correctly.",
+        "Check the bed and the tow hitch: heavy scratches and dents mean hard work or a lot of towing.",
+        "Test the A/C at midday, the screen, cameras and sensors.",
+        "Ask for the service history and have it checked at the dealer or a trusted garage with a computer scan.",
+      ]],
+      ["tip", "A pickup used for heavy work or towing trailers can look fine outside and be tired underneath. Ask the seller what it was used for; very high mileage with a low price is a reason to inspect more."],
+      ["cta", { text: "Want the full step-by-step inspection list?", href: "/blog/used-car-inspection-checklist", label: "Used car inspection checklist" }],
+
+      ["h2", "5. GCC or imported?"],
+      ["p", "Of the 22 F-150s listed on our site, 13 are GCC spec, 2 Canadian, 2 American, and the rest do not state the spec. GCC trucks are built for our heat and usually have a dealer history here. Imports can be cheaper, but many US pickups are sold after accidents or floods, so confirm the history before you pay."],
+      ["cta", { text: "Want the difference in detail and how to check the specs?", href: "/blog/gcc-vs-american-specs", label: "GCC or imported?" }],
+
+      ["h2", "6. Ford F-150 prices on CarsUAE now"],
+      ["p", "These are real numbers from 22 F-150 ads on our site today. They are asking prices, not final sale prices:"],
+      ["ul", [
+        "The median across all ads is about AED 66,000.",
+        "Model years 2012 to 2014: 3 trucks, AED 20,000 to 38,000, median about 30,000, mostly over 200,000 km.",
+        "Model years 2015 to 2020: 14 trucks, AED 29,000 to 130,000, median about 62,000; half have more than 185,000 km.",
+        "Model years 2021 to 2025: 5 trucks, AED 62,500 to 165,000, median about 90,000, with much lower mileage.",
+      ]],
+      ["p", "The wide range within each group comes from trim and engine: a Raptor or Platinum is not a basic XL. Mileage and condition move the price by thousands of dirhams."],
+      ["tip", "If you find a new-generation F-150 priced close to the old one, ask why before anything else: accident, flood, false mileage, or a hard working life."],
+      ["cta", { text: "Browse every Ford F-150 listed now and contact the seller directly.", href: "/used-cars/ford/f-150", label: "Ford F-150 for sale" }],
+    ],
+  },
   "used-mercedes-g-class-buying-guide": {
     title: "Used Mercedes G-Class for sale in the UAE: buying guide and prices, 2010 to 2025",
     description: "Buying a used Mercedes G-Class (G-Wagon) in the UAE? Old vs new generation, known faults, what to check before you pay, and G-Class prices on CarsUAE now.",

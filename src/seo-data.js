@@ -249,6 +249,7 @@ export const GUIDE_FOR = {
   "لاند روفر|ديفندر": "used-land-rover-defender-buying-guide",
   "جيب|رانجلر": "used-jeep-wrangler-buying-guide",
   "مرسيدس|الفئة G": "used-mercedes-g-class-buying-guide",
+  "فورد|F-150": "used-ford-f150-buying-guide",
 };
 
 // A short market summary for make, model and city pages, built from the live
