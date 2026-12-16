@@ -338,6 +338,73 @@ export const INFO_PAGES_EN = {
 };
 
 export const ARTICLES_EN = {
+  "used-mitsubishi-pajero-buying-guide": {
+    title: "Used Mitsubishi Pajero for sale in the UAE: buying guide and prices, 1999 to 2017",
+    description: "Buying a used Mitsubishi Pajero in the UAE? Generations and engines, the airbag recalls, the timing belt, what to check, and Pajero prices on CarsUAE now.",
+    body: [
+      ["p", "The Pajero is one of the best-known 4x4s in the UAE. Production ended in 2021, so any Pajero of the familiar shape is now a used one. The appeal is a family car with real four-wheel drive for far less than a Land Cruiser or Patrol. But most of those for sale are over 10 years old, so the inspection matters more than the price. This guide covers the generations and engines, the recall to ask about first, what to check and current prices on our site."],
+
+      ["h2", "1. Which generation and engine?"],
+      ["ul", [
+        "Third generation (1999 to 2006): the first Pajero with a one-piece (monocoque) body instead of body-on-frame, so it rides more comfortably. Cheap now, but 20 or more years old.",
+        "Fourth generation (2006 until production ended in 2021): most of what you will find. The same body concept, with stability and traction control.",
+        "Engines: all petrol V6 in our ads, 3.0, 3.5 and 3.8 litres. In the 2016 model, for example, the 3.5 makes about 186 hp and the 3.8 about 246 hp, a clear difference on hills and long trips.",
+        "Two doors or four: there is a short version and a long seven-seat version. The short one is lighter and easier in the desert; the long one suits families.",
+      ]],
+      ["tip", "Do not confuse the Pajero with the Montero Sport (some people call it Pajero Sport). It is a different car with different prices and parts, so check the name on the registration card before comparing prices."],
+
+      ["h2", "2. Most important: the airbag recall"],
+      ["p", "Do not skip this one. Al Habtoor Motors, the Mitsubishi dealer in the UAE, has announced several campaigns to replace airbag inflators in the Pajero. The propellant inside can deteriorate with heat and humidity over the years, and the inflator housing may rupture when the airbag deploys in a crash. The replacement is free."],
+      ["ul", [
+        "Passenger airbag, model years 2013 to 2017: 53,918 cars in the UAE (announced in March 2018).",
+        "Passenger airbag, model years 2010 to 2013: a campaign announced in 2017.",
+        "Driver airbag: the dealer lists a campaign on a number of Pajeros from 2006 to 2016, and another on Japanese-built cars from 1996 to 2000.",
+      ]],
+      ["p", "So most Pajeros on the market may fall under one or more of these campaigns. Take the VIN from the seller, enter it on the recall page of the Al Habtoor Mitsubishi website or call the dealer, and ask: is the car included, and was the part replaced? If it was not, have the seller do it before the sale, or book it yourself as soon as you buy."],
+      ["cta", { text: "Have the VIN? Check it free with us to confirm the model year and country of build before you call the dealer.", href: "/vin-check", label: "VIN check" }],
+
+      ["h2", "3. Common problems in a used Pajero"],
+      ["ul", [
+        "Timing belt: on the 3.8 it is due at about 100,000 to 110,000 km, and some technicians advise doing it earlier. The dealer itself warns that a worn belt can severely damage the engine. Ask when it was last changed; with no invoice, count its cost as part of the price.",
+        "Oil consumption: the 3.0 and 3.8 can start using oil after about 100,000 km. Check the level yourself and watch for blue exhaust smoke.",
+        "Gearbox: the 5-speed automatic is known to be durable, but a shudder between third and fourth can appear after 150,000 km.",
+        "Driveshaft joints: a vibration or knock as you pull away can mean worn driveshaft joints.",
+        "Brake discs: the original discs can warp, which you feel as steering shake under braking.",
+        "Rear A/C: a known weak point on high-mileage cars.",
+        "Rust underneath: especially on cars driven on sabkha or kept near the sea.",
+      ]],
+
+      ["h2", "4. What to check before you buy"],
+      ["ol", [
+        "Start the engine cold, listen for rattles and look at the colour of the smoke.",
+        "Test every four-wheel-drive mode (2H, 4H, 4HLc, 4LLc) and make sure each engages without grinding or delay. If the car has a rear differential lock, test that too.",
+        "Pull away gently, then drive at highway speed, and brake from speed in a safe place: no shaking and no pulling.",
+        "Run the front and rear A/C on cold for ten minutes at midday.",
+        "Put the car on a lift: rust, desert damage, oil leaks from the engine or differentials, and torn driveshaft boots.",
+        "Look at the door edges, tailgate, roof and around the glass: any rust or mismatched paint needs an answer.",
+        "Ask for the dealer history and service invoices, and compare their mileage with the odometer.",
+      ]],
+      ["tip", "If the car has a lift kit, inspect it more closely. Lifting can affect the rear driveshaft, and usually means a lot of desert use."],
+      ["cta", { text: "Want the full step-by-step inspection list?", href: "/blog/used-car-inspection-checklist", label: "Used car inspection checklist" }],
+
+      ["h2", "5. GCC or imported?"],
+      ["p", "GCC Pajeros are easy to find: of the 19 listed on our site, 16 are GCC spec and the other 3 do not state the spec. There is little reason to take an import unless its price and condition justify it. With a GCC car you can ask the local dealer directly about its history and recalls."],
+
+      ["h2", "6. Pajero prices on CarsUAE now"],
+      ["p", "These are real numbers from 19 Pajero ads on our site today (one has no price). They are asking prices, not final sale prices:"],
+      ["ul", [
+        "The median across all ads is about AED 23,000.",
+        "Model years 1999 to 2006: 4 cars, AED 11,800 to 17,000, with 200,000 to 333,000 km.",
+        "Model years 2009 to 2011: 7 cars, AED 8,500 to 25,000, median about 21,000.",
+        "Model years 2013 to 2017: 8 cars, AED 23,000 to 44,000, median about 32,000; half have less than 165,000 km.",
+      ]],
+      ["p", "Notice that a 2010 and a 2014 can be only a few thousand dirhams apart. If your budget allows, a newer car with lower mileage and a clear history costs you less than a cheaper one that needs a belt, A/C and driveshaft work."],
+      ["cta", { text: "Browse every Pajero listed now and contact the seller directly.", href: "/used-cars/mitsubishi/باجيرو", label: "Pajero for sale" }],
+
+      ["h2", "7. There is a new Pajero: should you wait?"],
+      ["p", "Mitsubishi unveiled the new Pajero on 2 September 2026: a ladder frame, a 2.4-litre turbo diesel, an 8-speed automatic and seven seats. It is expected in the Middle East and the UAE in 2027, with no UAE price announced yet. It will be in a very different price class. If your budget is AED 20,000 to 40,000, a used fourth generation is your option; what matters is picking a clean one with the recall work done."],
+    ],
+  },
   "used-ford-f150-buying-guide": {
     title: "Used Ford F-150 for sale in the UAE: buying guide and prices, 2012 to 2025",
     description: "Buying a used Ford F-150 in the UAE? The generations, known faults and recalls, what to check before you pay, and F-150 prices on CarsUAE right now.",

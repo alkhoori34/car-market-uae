@@ -250,6 +250,7 @@ export const GUIDE_FOR = {
   "جيب|رانجلر": "used-jeep-wrangler-buying-guide",
   "مرسيدس|الفئة G": "used-mercedes-g-class-buying-guide",
   "فورد|F-150": "used-ford-f150-buying-guide",
+  "ميتسوبيشي|باجيرو": "used-mitsubishi-pajero-buying-guide",
 };
 
 // A short market summary for make, model and city pages, built from the live
