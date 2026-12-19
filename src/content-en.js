@@ -338,6 +338,69 @@ export const INFO_PAGES_EN = {
 };
 
 export const ARTICLES_EN = {
+  "used-lexus-es-buying-guide": {
+    title: "Used Lexus ES for sale in the UAE: buying guide and prices, 2007 to 2025",
+    description: "Buying a used Lexus ES in the UAE? ES 250 vs ES 350 vs hybrid, the dashboard problem in the heat, what to check before you buy, and ES prices on CarsUAE now.",
+    body: [
+      ["p", "The Lexus ES is one of the most wanted luxury sedans in the UAE. Why? It has Lexus comfort and quiet, but its parts and servicing are close to the Camry, because it shares the same base. If you want a luxury car for work and family without German running costs, the ES makes sense. But the market has different generations and engines, and many cars are US imports. This guide covers the generations, the known problems, what to check and current prices on our site."],
+
+      ["h2", "1. Which generation?"],
+      ["ul", [
+        "Fifth generation (2007 to 2012): ES 350 with a 3.5-litre V6, facelifted in 2010. Cheap now, but most have high mileage and are over 14 years old.",
+        "Sixth generation (2013 to 2018): two versions arrived in the UAE: the ES 250 with a 2.5-litre four-cylinder (the same idea as the Camry engine) and the V6 ES 350. There is also an ES 300h hybrid. The 2016 facelift changed the grille and lights.",
+        "Seventh generation (2019 to 2025): an all-new shape, roomier inside, as ES 250, ES 350 and ES 300h hybrid. A 2022 update brought a new screen and safety systems.",
+        "Eighth generation (2026): arrived in the Middle East in September 2026 as the ES 350h hybrid and the electric ES 500e. It is new, so used ones are rare.",
+      ]],
+      ["tip", "The ES 250 is cheaper on fuel and parts; the ES 350 is stronger on highways and hills. If you mostly drive in the city, the 250 is more than enough."],
+
+      ["h2", "2. Known problems in a used ES"],
+      ["p", "The ES is generally one of the most reliable cars in its class, but there are points to watch:"],
+      ["ul", [
+        "Fifth-generation dashboard: owners of 2007 and later ES 350s reported the dashboard turning sticky, shiny and cracked in heat and sun, reflecting glare on the windscreen. The usual fix was replacing the whole dashboard. In the UAE climate this shows sooner, so look at it and touch it.",
+        "Carbon deposits: some early sixth-generation cars are reported to build up carbon on the valves. Watch for a rough idle or weak pull.",
+        "Recalls: older cars in this range have been covered by various recall campaigns over the years. Do not assume they were done; take the VIN and ask the dealer.",
+        "Hybrid: the hybrid battery is expensive if it fails. On an ES 300h, have the battery checked by the dealer or a specialist garage before you pay.",
+        "Screen and controls: on early seventh-generation cars, people found the touchpad awkward to use. It is not a fault, but try it before you buy.",
+      ]],
+      ["cta", { text: "Have the VIN? Check it free on our site and confirm the model year and country of manufacture.", href: "/vin-check", label: "VIN check" }],
+
+      ["h2", "3. GCC or American?"],
+      ["p", "This is the key point with the ES. Of the 17 ES ads on our site now, 8 are American specs, 6 GCC, one Japanese and the rest did not state specs. So more than half are imports."],
+      ["ul", [
+        "American cars are usually cheaper, but may come from an auction after an accident or flood. Ask for a vehicle history report and check the floor, carpets and under the seats.",
+        "GCC cars are built for the heat (stronger radiator and AC), and you can ask the local dealer about their service history directly.",
+        "The price gap should be clear. If the American car costs about the same as a GCC one, take the GCC car.",
+      ]],
+      ["cta", { text: "How do you tell GCC from American specs? Read our guide.", href: "/blog/gcc-vs-american-specs", label: "GCC or imported?" }],
+
+      ["h2", "4. What to check before you buy"],
+      ["p", "Do not rely on the Lexus name alone. A car that is 10 years old or more depends more on its owner than on the brand. Take it to a garage you trust or an inspection centre before you pay. The main points:"],
+      ["ol", [
+        "Start the engine cold, listen for any ticking and look at the exhaust smoke.",
+        "Drive on the highway and feel the gear changes: smooth, no jolts or delay.",
+        "Run the AC on cold for ten minutes at midday and check it cools well.",
+        "Check the dashboard and leather: cracks, shine or peeling from the sun.",
+        "Test all electrics: screen, camera, sensors and power seats.",
+        "Put the car on a lift: oil leaks, rust, or signs of repaint and accidents.",
+        "Ask for the dealer service record and compare its mileage with the odometer. Note that many cars for sale have over 200,000 km.",
+      ]],
+      ["tip", "The ES handles high mileage well if it was serviced regularly. A 200,000 km car with full invoices is better than a 120,000 km car you know nothing about."],
+
+      ["h2", "5. Lexus ES prices on CarsUAE now"],
+      ["p", "These are real figures from 17 Lexus ES ads on our site today. They are sellers' asking prices, not final sale prices:"],
+      ["ul", [
+        "The median across all ads is about AED 53,000.",
+        "2010 to 2015 models: 6 cars, AED 16,000 to 38,000.",
+        "2016 to 2018 models: 7 cars, AED 33,000 to 72,000, median about 57,000.",
+        "2019 and newer: 3 cars, AED 80,000 to 110,000.",
+      ]],
+      ["p", "Note that cars of the same year can differ by tens of thousands, usually because of specs (GCC or American) and mileage. Compare two cars with the same specs before judging a price."],
+      ["cta", { text: "Browse all Lexus ES cars for sale now and contact the seller directly.", href: "/used-cars/lexus/es", label: "Lexus ES for sale" }],
+
+      ["h2", "6. Summary"],
+      ["p", "If your budget is under 40,000, a GCC sixth-generation car with reasonable mileage is the smartest choice. If you can reach 80,000 or more, the seventh generation gives a newer look and more safety. Either way: check the VIN, know the specs, and do not pay a deposit before seeing the car yourself."],
+    ],
+  },
   "used-mitsubishi-pajero-buying-guide": {
     title: "Used Mitsubishi Pajero for sale in the UAE: buying guide and prices, 1999 to 2017",
     description: "Buying a used Mitsubishi Pajero in the UAE? Generations and engines, the airbag recalls, the timing belt, what to check, and Pajero prices on CarsUAE now.",
