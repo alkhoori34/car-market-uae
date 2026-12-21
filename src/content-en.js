@@ -338,6 +338,74 @@ export const INFO_PAGES_EN = {
 };
 
 export const ARTICLES_EN = {
+  "odometer-tampering-uae": {
+    title: "Odometer tampering on used cars in the UAE: how to find the real mileage before you buy",
+    description: "How to spot a rolled-back odometer on a used car in the UAE: normal mileage by model year, where to find mileage records, signs to look for, and what to do if cheated.",
+    body: [
+      ["p", "A clean car, a good price and low mileage. Before you celebrate, ask yourself: is that mileage real? Odometer tampering exists in the used market, and UAE courts ruled on several cases in 2026. The hard part is that you cannot see it: the car shines and the number looks fine. The good news is that the real mileage is usually recorded somewhere else. This guide shows where to look, what mileage is normal for each model year, and what to do if you discover the fraud after buying."],
+
+      ["h2", "1. Why do people roll back odometers?"],
+      ["p", "Because mileage changes the price. In a case decided by a court in Al Ain and reported by Emarat Al Youm in February 2026, a young man paid AED 85,000 for a car advertised with under 13,000 km. The dealer's records showed about 149,000 km. The expert said the defect cut the car's value by about AED 25,000. The court cancelled the sale, ordered a refund and added AED 10,000 in compensation."],
+      ["p", "Note one thing: the seller had sent odometer photos and mileage check reports, and the buyer had inspected the car himself. None of that revealed anything. The dealer's records did."],
+
+      ["h2", "2. What mileage is normal for each model year?"],
+      ["p", "To know if a number is odd, you need to know what is normal. These figures come from 1,052 cars listed on CarsUAE today (2011 models and newer, mileage as stated by the seller):"],
+      ["ul", [
+        "2024 and newer: median about 40,000 km; half the cars are between 20,000 and 68,000.",
+        "2021 to 2023: median about 98,000 km; half are between 70,000 and 130,000.",
+        "2018 to 2020: median about 162,000 km; half are between 124,000 and 207,000.",
+        "2015 to 2017: median about 189,000 km; half are between 140,000 and 248,000.",
+        "2011 to 2014: median about 215,000 km; half are between 169,000 and 280,000.",
+      ]],
+      ["p", "So a 2018 car showing 40,000 km is far below the usual. It may be genuine: a second car at home, or an owner who lives abroad. But a rare number needs proof, not words."],
+      ["tip", "Do not fear high mileage. A 180,000 km car with a full record is safer than one showing 60,000 km without a single invoice."],
+
+      ["h2", "3. Where can you find the real mileage?"],
+      ["p", "This is the most important step, because records are more honest than the odometer. Start at the top:"],
+      ["ol", [
+        "The dealer: take the VIN and ask the seller to call the dealer or go with you, then look at the mileage recorded at each service visit. If the last recorded visit is higher than the odometer, the matter is settled.",
+        "RTA vehicle condition certificate (Dubai): the RTA said it covers distance driven, annual test results, insurance and ownership. It is requested at rta.ae with the VIN, and the owner must approve with a code sent to their phone. Check the current fee on the site, and note that some cars have no records.",
+        "Federal accident records: the Emirates Vehicle Gate (evg.ae) has an accident enquiry by VIN. It may show the mileage at the time of an accident, so compare it with the odometer.",
+        "Imported cars: ask for a history report from a known provider, such as Carfax for American cars. Mileage is usually recorded there at auctions and inspections.",
+        "Garage invoices and oil change stickers: look in the glove box, on the door frame and under the bonnet. Sometimes whoever rolled back the odometer forgets the sticker.",
+      ]],
+      ["cta", { text: "Start with the VIN: check it free on our site to confirm the model year and country of manufacture match the ad, then ask the dealer.", href: "/vin-check", label: "VIN check" }],
+
+      ["h2", "4. Signs you can see yourself"],
+      ["p", "These signs do not prove fraud on their own, but they tell you when to be suspicious:"],
+      ["ul", [
+        "Pedals: a worn-smooth brake pedal with 40,000 km on the clock does not add up. If the pedals are new and the rest is tired, ask why they were changed.",
+        "Steering wheel, driver's seat and gear lever: peeling or very shiny leather means long use.",
+        "Tyres: the US safety agency NHTSA says a car with 20,000 miles (about 32,000 km) or less should still have its original tyres. If they were changed, ask why.",
+        "The instrument cluster: scratched screws around the dashboard, a loose-fitting panel or warning lights that do not work are all reasons to ask questions.",
+        "What the seller says: \"I don't know about the service history\" or \"the book is lost\" together with very low mileage.",
+      ]],
+      ["p", "At the inspection centre, ask specifically for a computer check of the mileage. Many cars store mileage in more than one computer, such as the gearbox unit, not only in the cluster. The regular renewal test is not enough: in another Al Ain case in May 2026, the odometer had been cut by 68,290 km, and the expert said only a specialist centre could detect it."],
+      ["cta", { text: "Want the full checklist for the body, engine and gearbox?", href: "/blog/used-car-inspection-checklist", label: "Used car inspection checklist" }],
+
+      ["h2", "5. Protect yourself before you pay"],
+      ["ul", [
+        "Write the mileage in the sale contract as a number, with a line where the seller confirms it is the true mileage.",
+        "Keep a copy of the ad and the WhatsApp chats, and photograph the odometer on delivery day.",
+        "Do not pay a deposit before you see the dealer's record.",
+        "If the seller refuses to give you the VIN or refuses an inspection, walk away.",
+      ]],
+
+      ["h2", "6. Already bought it and found the odometer was changed?"],
+      ["p", "The key point: do not delay. In a case reported by Emarat Al Youm in November 2026, a buyer paid AED 120,000 and the expert confirmed the odometer was changed before the sale. Even so, the Abu Dhabi commercial court did not hear her claim, because she received the car in August 2025 and only filed in October 2026. The court applied a six-month limit from delivery for hidden defects, and did not apply the one-year limit for fraud because she could not prove the seller knew."],
+      ["ol", [
+        "Get a written report from the dealer or a specialist centre showing the recorded mileage.",
+        "Notify the seller in writing straight away and keep the message.",
+        "If the seller is a showroom or trader, you can complain to the consumer protection authority in your emirate or the Ministry of Economy and Tourism.",
+        "Speak to a lawyer quickly. Time limits differ by type of sale and circumstances, and only a lawyer can tell you what applies to you.",
+      ]],
+      ["tip", "This is general information, not legal advice. Laws and time limits can change, so confirm with a lawyer or an official body."],
+
+      ["h2", "Summary"],
+      ["p", "The odometer is just a number; the record is the evidence. Compare the mileage with what is normal for the model year, ask the dealer using the VIN, have the car checked at a specialist centre, and write the mileage in the contract. An hour of questions can save you tens of thousands and months in court."],
+      ["cta", { text: "Ready to look? Browse used cars and compare the mileage of several cars from the same year.", href: "/used-cars", label: "Browse cars" }],
+    ],
+  },
   "used-lexus-es-buying-guide": {
     title: "Used Lexus ES for sale in the UAE: buying guide and prices, 2007 to 2025",
     description: "Buying a used Lexus ES in the UAE? ES 250 vs ES 350 vs hybrid, the dashboard problem in the heat, what to check before you buy, and ES prices on CarsUAE now.",
