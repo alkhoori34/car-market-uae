@@ -338,6 +338,69 @@ export const INFO_PAGES_EN = {
 };
 
 export const ARTICLES_EN = {
+  "used-lexus-is-buying-guide": {
+    title: "Used Lexus IS for sale in the UAE: buying guide and prices, 2006 to 2025",
+    description: "Buying a used Lexus IS in the UAE? IS 250 vs IS 300 vs IS 350, the dashboard problem in the heat, what to check before you buy, and IS prices on CarsUAE now.",
+    body: [
+      ["p", "The Lexus IS is the smallest sports sedan from Lexus, a direct rival to the Mercedes C-Class and BMW 3 Series. Why do people look for it? It gives you a sporty shape, rear-wheel drive and Lexus quality, at a used price well below the German cars and with lighter running costs. In the UAE you can find older ones under 20,000 dirhams and the latest facelift up to around 90,000. This guide covers the generations, the known problems, what to check and current prices on our site."],
+
+      ["h2", "1. Which generation?"],
+      ["ul", [
+        "First generation (up to 2005): sold in the US as the IS 300 with a 3.0-litre inline six. Rare now; most are old imports.",
+        "Second generation (2006 to 2013): IS 250 with a 2.5-litre V6 and IS 350 with a 3.5-litre V6, with a six-speed automatic. From 2008 there was also the IS F with a 5.0-litre V8 and an eight-speed automatic. The cheapest generation on the market.",
+        "Third generation (from 2014): a new shape and a roomier rear seat. It started as the IS 250 and IS 350, then a 2.0-litre turbo arrived as the IS 200t, later renamed IS 300. The most listed generation on our site.",
+        "Third-generation facelift (2021 models on): new styling and a revised chassis. Two rear-wheel-drive versions with an eight-speed automatic: the IS 300 with a 2.0 turbo (241 hp) and the IS 350 with a 3.5 V6 (311 hp); F SPORT comes only with the IS 350. It reached UAE showrooms at the end of 2020.",
+      ]],
+      ["tip", "The badge on the boot hints at the engine, but some owners change it. Confirm the engine size and model year from the registration card and VIN, not the badge."],
+
+      ["h2", "2. Known problems"],
+      ["p", "The IS is generally one of the most reliable cars in its class, but most cars on the market are old with high mileage. Watch these points:"],
+      ["ul", [
+        "Second-generation dashboard: owners in hot places reported the dashboard on 2006-on IS models turning sticky and shiny and melting in the sun, sometimes with the door panels too. Lexus issued a technical bulletin in 2011 and replaced them on cars under warranty. In UAE heat it shows sooner, so touch it and check for glare on the windscreen.",
+        "Carbon build-up on the IS 250: the second-generation 2.5 is direct-injected, and many owners report carbon deposits causing a rough idle, ticking and weak pull. If the car shakes at idle, have a garage check it before you agree a price.",
+        "Takata airbags: IS models built between 2005 and 2011 were recalled in markets such as Australia for the Takata front-passenger airbag, whose inflator can corrode and rupture. Ask the dealer with the VIN whether the recall was done.",
+        "High mileage: most 2014 to 2018 cars on our site have between 170,000 and 325,000 km. That is not a fault on its own for a Lexus, but the service record matters more than the year.",
+        "Suspension and brakes: as a rear-drive sports sedan, many were driven hard. Listen for front-end knocks over bumps and check tyre wear; more wear on the inside than outside points to alignment or suspension trouble.",
+      ]],
+      ["cta", { text: "Have the VIN? Check it free and see the model year, country of manufacture and recalls where available.", href: "/vin-check", label: "VIN check" }],
+
+      ["h2", "3. GCC or imported?"],
+      ["p", "Of the 20 IS ads on our site now, 7 are American specs, 5 GCC and 8 did not state specs. So imports outnumber GCC cars, which makes the history question important."],
+      ["ul", [
+        "American cars are usually cheaper but may come from an auction after an accident or flood. Ask for a vehicle history report and check the floor, carpets and under the seats.",
+        "GCC cars are built for the heat (stronger radiator and AC), and you can ask the Lexus dealer here about their service history with the VIN.",
+        "If the seller did not state the specs, ask directly and confirm with the VIN yourself.",
+      ]],
+      ["cta", { text: "Want the difference in detail and how to confirm the specs?", href: "/blog/gcc-vs-american-specs", label: "GCC or imported?" }],
+
+      ["h2", "4. Quick checklist before buying"],
+      ["ol", [
+        "Start the car cold and listen to the engine for the first minute. Shaking or ticking needs an explanation.",
+        "Look at the dashboard and door panels, especially on the second generation.",
+        "Drive it in traffic and on the highway and check the gearbox shifts smoothly without jolts.",
+        "Run the AC at full cold for ten minutes.",
+        "Try the screen, camera, power seats and every button.",
+        "Have a garage read the computer codes and look underneath for oil leaks or accident signs.",
+        "Ask for the service record and compare its mileage with the odometer.",
+      ]],
+      ["cta", { text: "Want the full checklist for body, engine and gearbox?", href: "/blog/used-car-inspection-checklist", label: "Used car inspection checklist" }],
+
+      ["h2", "5. Lexus IS prices on CarsUAE now"],
+      ["p", "Real numbers from the 19 IS ads with a price on our site today. These are asking prices, not final sale prices:"],
+      ["ul", [
+        "The median across all ads is about 37,000 dirhams, with prices from 9,000 to 90,000.",
+        "2007 to 2012 models (second generation): 4 cars, 9,000 to 19,000 dirhams.",
+        "2014 to 2018 models (third generation before the facelift): 11 cars, 22,000 to 48,000 dirhams, median about 39,000.",
+        "2019 to 2021 models: 3 cars, 75,000 to 90,000 dirhams.",
+      ]],
+      ["p", "So under 20,000 gets you a second-generation car, but expect high mileage and keep part of the budget for repairs. From 35,000 to 48,000 you reach most 2016 to 2018 third-generation cars. Newer models need more than 75,000. The number of ads is still small, so these figures move with every new listing."],
+      ["tip", "If an IS is much cheaper than others of the same year and mileage, ask why before sending any deposit. Never transfer money before you have seen the car and the registration yourself."],
+      ["cta", { text: "Browse every Lexus IS for sale now and contact the seller directly.", href: "/used-cars/lexus/is", label: "Lexus IS for sale" }],
+
+      ["h2", "Summary"],
+      ["p", "The Lexus IS is a good choice if you want a luxury sports sedan without German running costs. The second generation is cheap, but check the dashboard, engine and recalls. The third generation is the most listed and the best value, though mileage is often high. The 2021 facelift is newer and pricier. In every case: service record, a long test drive, a VIN check and a garage inspection before you pay."],
+    ],
+  },
   "odometer-tampering-uae": {
     title: "Odometer tampering on used cars in the UAE: how to find the real mileage before you buy",
     description: "How to spot a rolled-back odometer on a used car in the UAE: normal mileage by model year, where to find mileage records, signs to look for, and what to do if cheated.",
