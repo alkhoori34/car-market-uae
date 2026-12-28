@@ -338,6 +338,75 @@ export const INFO_PAGES_EN = {
 };
 
 export const ARTICLES_EN = {
+  "used-range-rover-sport-buying-guide": {
+    title: "Used Range Rover Sport for sale in the UAE: buying guide and prices, 2014 to 2024",
+    description: "Buying a used Range Rover Sport in the UAE? The generations, air suspension and electrical problems, what to check before you buy, and Range Rover Sport prices on CarsUAE now.",
+    body: [
+      ["p", "The Range Rover Sport is the smaller, lighter sibling of the full-size Range Rover. It looks sportier, drives better on the road, and keeps Land Rover's luxury and off-road ability. In the UAE you can find older ones under 25,000 dirhams and the latest generation above 300,000. Like any used Land Rover, it needs a careful buyer: the purchase price can look tempting, but suspension or electrical repairs are expensive. This guide covers the generations, the known problems, what to check and current prices on our site."],
+
+      ["h2", "1. Which generation?"],
+      ["ul", [
+        "First generation L320 (2005 to 2013): built on a chassis related to the Discovery; the top petrol engine was a 5.0-litre supercharged V8. A 2009 update brought new styling, a new interior and newer engines. The cheapest on the market, but old.",
+        "Second generation L494 (2014 to 2022 model years): an aluminium body more than 200 kg lighter than the first generation. The best-known petrol engines are the 3.0-litre supercharged V6 and the 5.0-litre supercharged V8, plus the sporty SVR with the V8. The most listed generation on our site.",
+        "Second-generation update (2018 models on): new bumper and grille, newer LED lights, and a cabin with two 10-inch touchscreens (Touch Pro Duo). It also brought the P400e plug-in hybrid, and the SVR rose to about 575 PS.",
+        "Third generation L461 (from the 2023 model year): revealed in May 2022 on the same platform as the latest Range Rover. Engines are a 3.0 six-cylinder mild hybrid (P400), two plug-in hybrids (P440e and P510e) and a 4.4-litre twin-turbo V8. Air suspension is standard.",
+      ]],
+      ["tip", "Some owners fit newer bumpers and lights to older cars. Don't judge the year by the looks; the real year is on the registration card and the VIN."],
+
+      ["h2", "2. Air suspension: check it first"],
+      ["p", "The Range Rover Sport rides on air suspension that raises and lowers the car, and it is one of the most common things to fail on used ones. A car leaning to one side with a warning light usually has a suspension fault, and it is costly to fix. In our heat the compressor works harder, so check it properly."],
+      ["ul", [
+        "Try every ride height (normal, raised off-road and lowered access); it should move smoothly with no error message.",
+        "Look at the car parked on level ground: if it sits low at the front, rear or one side, there is probably a leak.",
+        "If you can, see it in the morning after it has stood overnight. A car that sinks overnight has a problem.",
+        "A knock from the front at low speed can come from the lower arm bushes.",
+      ]],
+
+      ["h2", "3. Electrics, brakes and leaks"],
+      ["p", "The L494 is full of electronic systems, and that is where most complaints come from:"],
+      ["ul", [
+        "Battery: battery drain is a known issue, and because everything depends on electrics, a weak battery causes strange faults. Ask when it was replaced.",
+        "Buttons and screens: owners have reported faults with windows, remote locking, mirrors, touchscreen sensitivity and the instrument display. Try every button yourself.",
+        "Electric parking brake: the actuator can stick and fail to release fully, which ruins the discs. Changing the pads needs proper diagnostic equipment, not just any garage.",
+        "Water leaks: the tailgate and sunroof are known to leak when the seals are poorly fitted. Check the carpets and around the spare wheel for damp or water marks.",
+        "Doors: in the UK there was a 2015 recall for cars built between March 2012 and May 2015 because a door might not latch properly. Make sure every door closes and locks.",
+        "Underneath: it goes off-road, so look for damage or rust on the floor.",
+      ]],
+      ["tip", "A used Range Rover Sport is one of the cars where a full inspection at a garage that knows Land Rover, with a proper diagnostic scan, is well worth paying for. If you can buy an extended warranty with it, it will save you a lot of worry."],
+
+      ["h2", "4. Engine and gearbox"],
+      ["ol", [
+        "Start the car cold and listen to the first seconds: a tick or chain rattle needs an explanation.",
+        "Look around the engine and under the car for oil leaks.",
+        "Drive it in traffic and on the motorway, and check the gearbox shifts smoothly without jolts.",
+        "If the car suddenly loses power, the causes can be many (an air leak, a sensor or the catalytic converter), so have a garage diagnose it before you agree a price.",
+        "Run the air conditioning at maximum for ten minutes, including the rear unit.",
+        "Ask for the service history: Land Rovers do not forgive late oil changes, and a dealer or specialist record makes a real difference to price and peace of mind.",
+      ]],
+      ["cta", { text: "Want the full checklist for body, engine and gearbox?", href: "/blog/used-car-inspection-checklist", label: "Used car inspection checklist" }],
+
+      ["h2", "5. GCC or imported? And recalls"],
+      ["p", "Of the 17 Range Rover Sport ads on our site now, 9 are GCC spec, 4 are US imports and 4 don't state the specs. GCC cars are built for our heat, and you can ask the Land Rover dealer here about service history and open campaigns using the VIN. Imports are often cheaper, but find out why the car was sold abroad and whether it has accident or flood history, and ask for a vehicle history report."],
+      ["p", "Land Rover has issued several recalls on the second generation, including for airbags, seatbelts, brake hoses and emergency braking. The easiest check: give the dealer the VIN and ask whether the campaigns were done."],
+      ["cta", { text: "Have the VIN? Check it free to see the model year, country of manufacture and recalls where available.", href: "/vin-check", label: "VIN check" }],
+
+      ["h2", "6. Range Rover Sport prices on CarsUAE now"],
+      ["p", "These are real numbers from the 17 Range Rover Sport ads on our site today with a clear price. They are asking prices, not final sale prices:"],
+      ["ul", [
+        "The median across all ads is about 69,000 dirhams, with prices from 18,000 to 318,000 dirhams.",
+        "2012 and 2013 models: two cars, at 18,000 and 24,000 dirhams.",
+        "2014 to 2017 models (second generation before the update): 8 cars, from 36,000 to 87,000 dirhams, median about 53,500, most with more than 175,000 km.",
+        "2018 to 2021 models (after the update): 5 cars, from 72,000 to 105,000 dirhams, median about 85,000.",
+        "2023 and 2024 models (new generation): two cars, at 305,000 and 318,000 dirhams.",
+      ]],
+      ["p", "So with a budget of about 50,000 you will find a 2014 to 2017 second-generation car, but expect high mileage and keep part of the budget for maintenance. From 75,000 to 105,000 you reach the updated models. The new generation asks roughly four times as much. We still have few ads, so the numbers change with every new listing."],
+      ["tip", "If a Range Rover Sport is much cheaper than others of the same year and mileage, ask why before you transfer any deposit. An unusually low price on this car usually means a repair is waiting for you."],
+      ["cta", { text: "Browse every Range Rover Sport listed now and contact the seller directly.", href: "/used-cars/land-rover/رينج-روفر-سبورت", label: "Range Rover Sport for sale" }],
+
+      ["h2", "Summary"],
+      ["p", "The Range Rover Sport is a good choice if you want Land Rover luxury with a sportier look and lighter driving than the full-size Range Rover. The 2014 to 2017 second generation offers the best price, 2018-on models are newer and more comfortable, and the new generation suits a big budget. In every case: check the air suspension and electrics carefully, ask for the service history, check the VIN, and have a specialist garage inspect it before you pay."],
+    ],
+  },
   "used-lexus-is-buying-guide": {
     title: "Used Lexus IS for sale in the UAE: buying guide and prices, 2006 to 2025",
     description: "Buying a used Lexus IS in the UAE? IS 250 vs IS 300 vs IS 350, the dashboard problem in the heat, what to check before you buy, and IS prices on CarsUAE now.",
