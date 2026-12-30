@@ -338,6 +338,79 @@ export const INFO_PAGES_EN = {
 };
 
 export const ARTICLES_EN = {
+  "used-lexus-gs-buying-guide": {
+    title: "Used Lexus GS for sale in the UAE: buying guide and prices, 2006 to 2020",
+    description: "Buying a used Lexus GS in the UAE? GS 350 vs GS 460 vs GS F, the known problems of each generation, what to check before you buy, and GS prices on CarsUAE now.",
+    body: [
+      ["p", "The Lexus GS is Lexus's mid-size luxury sedan, between the softer ES and the big LS. Its direct rivals are the Mercedes E-Class and the BMW 5 Series. Why do people look for one? It is rear-wheel drive, sportier to drive than the ES, built to Lexus quality, and much cheaper used than the German cars. One key fact: Lexus ended GS production in August 2020, so every GS on the market is used and the last model year is 2020. This guide covers the generations, the known problems, what to check and current prices on our site."],
+
+      ["h2", "1. Which generation?"],
+      ["ul", [
+        "Third generation (2006 to 2011): GS 350 with a 3.5-litre V6 and GS 430 with a V8. From 2008 the V8 version became the GS 460, with a 4.6-litre engine of about 342 hp and an eight-speed automatic. There was also a GS 450h hybrid. The cheapest on the market, but now more than 15 years old.",
+        "Fourth generation (2012 to 2015): new look with the large spindle grille, the GS 350 with a 3.5-litre V6 of about 306 hp, and the GS 450h hybrid.",
+        "Fourth-generation update (2016 to 2020 models): new front end and LED lights, the GS 350 rose to 311 hp with an eight-speed automatic, and a 2.0-litre turbo version of 241 hp arrived as the GS 200t, later renamed GS 300 in some markets. The sporty GS F with a 5.0-litre V8 came in the same period.",
+        "F SPORT: not a different engine but sportier styling and suspension, usually on a GS 350. Don't pay a big premium for the badge alone; check what the car really has.",
+      ]],
+      ["tip", "The badge on the boot proves nothing; some owners change it or fit an F SPORT look to a standard car. Confirm the engine size and model year from the registration card and the VIN."],
+
+      ["h2", "2. Known problems of the third generation (2006 to 2011)"],
+      ["ul", [
+        "Cold-start clatter: some early 3.5 V6 engines had an oil line that could starve the engine of oil at start-up and make a metallic noise. A service bulletin covers it, so start the car cold and listen to the first seconds.",
+        "Transmission: owners report harsh shifts, clunks or surging. If you feel this on the test drive, the safer choice is to walk away, as the reported fixes don't reliably cure it.",
+        "Door hinges: they can wear, making a door sag or close hard. Open and close every door.",
+        "Lights: flickering xenon headlights can mean a failing ballast, which in some cases is sold only with the whole headlight unit, so the repair is expensive.",
+        "Modifications: be wary of lowered cars or cars on big aftermarket wheels; they hurt suspension and reliability.",
+      ]],
+
+      ["h2", "3. What to watch on the fourth generation (2012 to 2020)"],
+      ["ul", [
+        "Seat belts and doors: in some cars the belt latch gets caught between the door and the body and damages the door trim and sill plate. Check the doors from the inside.",
+        "Battery: a weak battery brings up warning lights and upsets some systems, and replacing it needs the right procedure. Have a garage test it.",
+        "Sunroof: some owners report rattles or wind noise. Listen on the motorway.",
+        "Paint and wheels: there are complaints about weak finish durability, especially on F SPORT wheels. Check the bumper, bonnet and sills.",
+        "Recalls: there have been several, including a brake system defect on some 2013 cars. Ask a Lexus dealer with the VIN whether all were done.",
+        "GS 450h hybrid: if you find one, have a Lexus technician check the hybrid system and battery before you pay.",
+      ]],
+      ["cta", { text: "Have the VIN? Check it free and see the model year, country of manufacture and recalls where available.", href: "/vin-check", label: "VIN check" }],
+
+      ["h2", "4. GCC or imported?"],
+      ["p", "Of the 14 GS ads on our site now: 5 are US imports, 2 are GCC, 2 are listed as Japanese, and 5 don't state the specs. So GCC cars are few and most are imported."],
+      ["ul", [
+        "Imports are usually cheaper but may come from an auction after an accident or flood. Ask for a history report and check the floor, under the seats and the carpets.",
+        "GCC cars are built for our heat, and you can ask the local dealer about their service history.",
+        "If the seller didn't state the specs, ask directly and confirm with the VIN yourself.",
+      ]],
+      ["cta", { text: "Want the difference in detail and how to confirm the specs?", href: "/blog/gcc-vs-american-specs", label: "GCC or imported?" }],
+
+      ["h2", "5. Quick pre-purchase checklist"],
+      ["ol", [
+        "Start the car cold and listen for the first minute.",
+        "Drive it in traffic and on the motorway and see whether the gearbox shifts smoothly.",
+        "Run the AC at full cold for ten minutes.",
+        "Open and close every door and check the trim and sills.",
+        "Try the screen, camera, sunroof and every button.",
+        "Have a garage read the fault codes, test the battery and look underneath for leaks or accident signs.",
+        "Ask for the service record and compare its mileage with the odometer. Lexus recommends premium fuel for the GS 350, so ask what the seller used.",
+      ]],
+      ["cta", { text: "Want the full checklist for body, engine and gearbox?", href: "/blog/used-car-inspection-checklist", label: "Used car inspection checklist" }],
+
+      ["h2", "6. Lexus GS prices on CarsUAE now"],
+      ["p", "These are real numbers from 13 GS ads on our site today with a stated price. They are asking prices, not final sale prices:"],
+      ["ul", [
+        "The median price is about 42,000 dirhams, with prices from 11,000 to 70,000.",
+        "2006 model (third generation): one car at 11,000 dirhams with over 470,000 km.",
+        "2013 to 2015 models (fourth generation before the update): 5 cars, 21,000 to 42,000 dirhams.",
+        "2016 model (first year after the update): 3 cars, 38,000 to 56,000 dirhams.",
+        "2017 and 2018 models: 4 cars with a price, 65,000 to 70,000 dirhams.",
+      ]],
+      ["p", "So a budget of 35,000 to 45,000 gets most 2013 to 2016 cars, and for 2017 or newer plan on about 65,000 to 70,000. Most cars listed have between 125,000 and 330,000 km, so the service record matters more than the year. The number of cars is still small, so these figures change with every new ad."],
+      ["tip", "If a GS is much cheaper than others of the same year and mileage, ask why. And never send a deposit before you see the car and the registration card yourself."],
+      ["cta", { text: "Browse every Lexus GS listed now and contact the seller directly.", href: "/used-cars/lexus/gs", label: "Lexus GS for sale" }],
+
+      ["h2", "Summary"],
+      ["p", "The Lexus GS is a good choice if you want a rear-wheel-drive luxury sedan with sporty handling without German running costs. The third generation is cheap, but check the gearbox and the cold engine. The fourth generation is the most listed, and 2016-on cars are newer with an eight-speed gearbox and more safety systems. In every case: service record, a long test drive, a VIN check and a garage before you pay."],
+    ],
+  },
   "used-range-rover-sport-buying-guide": {
     title: "Used Range Rover Sport for sale in the UAE: buying guide and prices, 2014 to 2024",
     description: "Buying a used Range Rover Sport in the UAE? The generations, air suspension and electrical problems, what to check before you buy, and Range Rover Sport prices on CarsUAE now.",
