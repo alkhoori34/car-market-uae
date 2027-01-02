@@ -338,6 +338,75 @@ export const INFO_PAGES_EN = {
 };
 
 export const ARTICLES_EN = {
+  "used-toyota-rav4-buying-guide": {
+    title: "Used Toyota RAV4 for sale in the UAE: buying guide and prices, 2006 to 2024",
+    description: "Buying a used Toyota RAV4 in the UAE? The generations, petrol vs hybrid, the battery recall and known problems, what to check, and RAV4 prices on CarsUAE now.",
+    body: [
+      ["p", "The Toyota RAV4 is one of the best-known compact SUVs in the world, and in the UAE people like it because it is practical for a small family, economical, easy to find parts for and holds its value. It is smaller and cheaper than the Prado and Land Cruiser, so it suits anyone who wants a high car for commuting without big running costs. This guide covers the generations, petrol vs hybrid, the known problems, what to check before you pay, and current prices on CarsUAE."],
+
+      ["h2", "1. Which generation?"],
+      ["ul", [
+        "Older generations (up to 2005): small cars with a four-cylinder engine. Sometimes cheap, but now more than 20 years old, so condition matters more than anything.",
+        "Third generation (2006 to 2012): bigger, with a four-cylinder and an optional V6. From 2009 the base engine became a 2.5-litre instead of the 2.4.",
+        "Fourth generation (2013 to 2018): Toyota dropped the V6 and kept a four-cylinder with a six-speed automatic. The first RAV4 Hybrid arrived in 2016.",
+        "Fifth generation (2019 to 2025): a more rugged look, a 2.5-litre engine with an eight-speed automatic, and a hybrid with a CVT. A plug-in hybrid followed in 2021.",
+        "Sixth generation (from 2026): revealed by Toyota in 2025, hybrid or plug-in hybrid only, with no petrol-only version. It will be rare on the used market for a while.",
+      ]],
+      ["tip", "The badge on the tailgate proves nothing. Check the model year, engine and specs from the registration card and the VIN, not just the seller's word."],
+
+      ["h2", "2. Petrol or hybrid?"],
+      ["p", "Most RAV4s listed on our site are petrol. A hybrid saves fuel, especially in city traffic, but on a used one check the hybrid battery and its cooling, because UAE heat is hard on batteries. Ask for the dealer service history and have a Toyota technician check the hybrid system before you pay."],
+      ["cta", { text: "Torn between hybrid and petrol? Read our guide to used hybrids in the UAE heat.", href: "/blog/used-hybrid-car-uae", label: "Hybrid or petrol?" }],
+
+      ["h2", "3. Known problems to ask about"],
+      ["ul", [
+        "Battery recall (2013 to 2018 models): in 2023 Toyota recalled more than 1.8 million RAV4s in the US. Some replacement batteries are smaller than the original, can move in sharp turns, and if the positive terminal touches the hold-down clamp a short circuit can cause a fire. The free fix replaces the battery tray and clamp. Ask a Toyota dealer with the VIN whether the car is covered and whether the work was done.",
+        "Hybrid fuel tank (2019 and 2020): owners reported the tank would not fill completely and the fuel gauge was inaccurate. Toyota opened a customer support program for the fuel tank and sender gauge instead of a recall. On a hybrid from these years, fill the tank and see how many litres go in.",
+        "Oil use on the third generation: some 2006 and 2007 four-cylinder cars were reported to burn too much oil. Ask how often the seller tops up oil and look for blue smoke from the exhaust.",
+        "Second generation: some sources advise avoiding 2001 to 2003 models because of transmission and oil-use complaints. These are old cars anyway, so inspect carefully.",
+      ]],
+      ["cta", { text: "Have the VIN? Check it free to see the model year, country of build and recalls where available.", href: "/vin-check", label: "VIN check" }],
+
+      ["h2", "4. GCC or imported?"],
+      ["p", "Most RAV4 ads on our site now say GCC specs, with a few US imports. GCC cars are built for our heat and the local dealer can show their service history. Imports are usually cheaper but may come from an auction after an accident or a flood."],
+      ["ul", [
+        "Ask for a vehicle history report on an import, and check the floor, under the seats and the carpets for water marks or rust.",
+        "If the seller did not state the specs, ask directly and confirm with the VIN.",
+        "Compare the price with GCC cars of the same year and mileage; a big difference needs a clear reason.",
+      ]],
+      ["cta", { text: "Want the full difference and how to confirm the specs?", href: "/blog/gcc-vs-american-specs", label: "GCC or imported?" }],
+
+      ["h2", "5. Quick pre-purchase checklist"],
+      ["ol", [
+        "Start the car cold and listen for the first minute; watch the exhaust for smoke.",
+        "Drive it in traffic and on the highway and check the gearbox shifts smoothly, without shudder or delay.",
+        "Run the AC at full cold for ten minutes; a weak AC shows quickly in a small SUV.",
+        "Open the bonnet and look at the battery: is it held firmly and the right size for the tray?",
+        "Test the four-wheel drive on AWD cars, the camera, the screen and every button.",
+        "Have a garage read the computer codes and look underneath for leaks or accident damage.",
+        "Ask for the service record and compare its mileage with the odometer.",
+      ]],
+      ["cta", { text: "Want the full body, engine and gearbox checklist?", href: "/blog/used-car-inspection-checklist", label: "Used car inspection checklist" }],
+
+      ["h2", "6. Toyota RAV4 prices on CarsUAE now"],
+      ["p", "Real numbers from about 10 RAV4 ads on our site today. These are asking prices, not final sale prices:"],
+      ["ul", [
+        "Prices range from AED 12,000 to 89,000, and about half the ads ask AED 35,000 or less.",
+        "2000 to 2005 models: AED 12,000 to 32,000, depending on condition and mileage.",
+        "2012 model: about AED 19,000 to 20,000.",
+        "2016 to 2018 models (fourth generation): AED 35,000 to 51,000.",
+        "2020 and 2021 models (fifth generation): AED 44,000 for a US import and AED 77,500 for a GCC car with about 103,000 km.",
+        "2024 GCC model with about 53,000 km: AED 89,000.",
+      ]],
+      ["p", "So a budget of AED 35,000 to 50,000 gets you a fourth-generation car, and a GCC fifth generation needs more than AED 75,000. We have few ads, so the numbers change with each new listing. To compare with new prices, we have a page of new Toyota prices taken from the official dealer's site."],
+      ["cta", { text: "Compare with new RAV4 prices in the UAE from the official dealer's site.", href: "/new-cars/toyota", label: "New Toyota prices" }],
+      ["tip", "If a RAV4 is much cheaper than others of the same year and mileage, ask why. Never transfer a deposit before you have seen the car and the registration card yourself."],
+      ["cta", { text: "Browse every Toyota RAV4 listed now and contact the seller directly.", href: "/used-cars/toyota/راف-فور", label: "RAV4 for sale" }],
+
+      ["h2", "Summary"],
+      ["p", "The Toyota RAV4 is a good choice if you want a practical, economical high car. The fourth generation (2013 to 2018) is the most affordable, but check the battery recall. The fifth generation is newer and stronger and offers a hybrid, at a higher price. Either way: service history, a long test drive, a VIN check and a garage inspection before you pay."],
+    ],
+  },
   "used-lexus-gs-buying-guide": {
     title: "Used Lexus GS for sale in the UAE: buying guide and prices, 2006 to 2020",
     description: "Buying a used Lexus GS in the UAE? GS 350 vs GS 460 vs GS F, the known problems of each generation, what to check before you buy, and GS prices on CarsUAE now.",

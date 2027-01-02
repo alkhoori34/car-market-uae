@@ -256,6 +256,7 @@ export const GUIDE_FOR = {
   "لكزس|IS": "used-lexus-is-buying-guide",
   "لاند روفر|رينج روفر سبورت": "used-range-rover-sport-buying-guide",
   "لكزس|GS": "used-lexus-gs-buying-guide",
+  "تويوتا|راف فور": "used-toyota-rav4-buying-guide",
 };
 
 // A short market summary for make, model and city pages, built from the live
