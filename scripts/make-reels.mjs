@@ -1,5 +1,6 @@
 // Builds car reels on GitHub Actions (no owner Chrome needed).
-// Picks live listings that will be posted soon and have no reel yet, opens the
+// Picks live listings that will be posted soon and have no reel yet (or one
+// from before the cover frame, COVER_SINCE), opens the
 // live reel maker (carsuae.net/tools/reel.html?noupload=1) in headless Chrome,
 // takes the MP4, adds the music with ffmpeg when Chrome could not encode audio,
 // and stores it through the Supabase function reel-upload (GitHub OIDC auth).
@@ -14,6 +15,8 @@ const ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZ
 const FN = `${SB}/functions/v1/reel-upload`;
 const SITE = process.env.SITE || 'https://carsuae.net';
 const MAX = Number(process.env.MAX || 12);
+// reels made before this have no cover frame (car name + specs): make them again
+const COVER_SINCE = '2027-01-02T15:24:00Z';
 const MUSIC = 'public/media/reel/music.m4a';
 
 async function oidc() {
@@ -32,7 +35,7 @@ async function fn(body) {
 async function pick() {
   if (process.env.IDS) return process.env.IDS.split(',').map(s => s.trim()).filter(Boolean);
   const since = new Date(Date.now() - 10 * 864e5).toISOString(), now = new Date().toISOString();
-  const q = `select=id,images,make,model&reel_url=is.null&social_posted_at=is.null&created_at=gte.${since}&expires_at=gt.${now}&or=(sold.is.null,sold.eq.false)&duplicate=not.is.true&order=created_at.desc&limit=200`;
+  const q = `select=id,images,make,model&social_posted_at=is.null&created_at=gte.${since}&expires_at=gt.${now}&and=(or(sold.is.null,sold.eq.false),or(reel_url.is.null,reel_made_at.lt.${COVER_SINCE}))&duplicate=not.is.true&order=created_at.desc&limit=200`;
   const r = await fetch(`${SB}/rest/v1/listings?${q}`, { headers: { apikey: ANON, Authorization: 'Bearer ' + ANON } });
   if (!r.ok) throw new Error('listings query ' + r.status + ' ' + (await r.text()).slice(0, 200));
   const rows = (await r.json()).filter(x => (x.images || []).length >= 3);

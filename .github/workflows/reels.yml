@@ -13,7 +13,7 @@ on:
       max:
         description: 'Max reels this run'
         required: false
-        default: '12'
+        default: '20'
   push:
     branches: [main]
     paths: ['scripts/make-reels.mjs', '.github/workflows/reels.yml']
@@ -48,4 +48,4 @@ jobs:
       - run: node /tmp/pw/make-reels.mjs
         env:
           IDS: ${{ github.event.inputs.ids }}
-          MAX: ${{ github.event_name == 'push' && '2' || github.event.inputs.max || '12' }}
+          MAX: ${{ github.event_name == 'push' && '20' || github.event.inputs.max || '20' }}

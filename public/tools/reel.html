@@ -103,7 +103,97 @@ const specs = () => {
   return s.slice(0, 4);
 };
 
+// ---------- cover (owner, 2027-01-02) ----------
+// The first COVER_T seconds are a still "poster" frame: car name, year, photo,
+// spec tiles, price. Instagram/TikTok/Facebook use it as the post's cover (first
+// frame / videoCoverMilliseconds). Profile grids crop to the middle 3:4, so
+// everything sits between y=250 and y=1670; the grid's view count covers the
+// bottom-right corner of that area, which stays empty.
+const COVER_T = 1.5;
+const TRIMS = [['Long Range', /long\s*e?\s*range|longe range|لونج رينج|لونق رينج/i], ['GXR', /\bGXR\b/i], ['VXR', /\bVX-?R\b/i], ['EXR', /\bEXR\b/i], ['VXS', /\bVXS\b/i], ['TXL', /\bTXL\b/i], ['Platinum', /\bplatinum\b|بلاتينيوم|بلاتينيم/i], ['Titanium', /\btitanium\b|تيتانيوم/i], ['Denali', /\bdenali\b|دينالي/i], ['F Sport', /\bf[\s-]*sport\b|اف سبورت/i], ['Autobiography', /\bautobiography\b|اوتوبيوغرافي|أوتوبيوغرافي/i], ['Raptor', /\braptor\b|رابتر/i], ['Rubicon', /\brubicon\b|روبيكون/i], ['Z71', /\bZ71\b/i], ['LTZ', /\bLTZ\b/i]];
+function trim() {
+  const d = D.description || '';
+  // converted / body-kit cars mention trims they are not
+  if (/محو[ّ]?ل|تحويل|كيت|\bkit\b|convert|شكل\s/i.test(d)) return '';
+  const m = TRIMS.filter(([, re]) => re.test(d));
+  return m.length === 1 && !D._title.toLowerCase().includes(m[0][0].toLowerCase()) && !m[0][1].test(D._title) ? m[0][0] : '';
+}
+function coverSpecs() {
+  const d = (D.description || '').replace(/[\u064B-\u0652\u2060-\u206F]/g, ''), s = [];
+  if (D.mileage) s.push(['km', fmt(D.mileage) + ' كم']);
+  if (D.specs) s.push(['globe', D.specs]);
+  if (D.condition === 'جديدة') s.push(['check', 'جديدة']);
+  // only what the seller wrote, and not when the text also denies/limits it
+  if (/(على|تحت)\s*ال?ضمان|ضمان\s*(ال)?وكال|under warranty/i.test(d) && !/(بدون|خارج|انته\S*|منتهي\S*|خلص)\s*(ال)?ضمان|الضمان\s*(منتهي|خلص|انته)/.test(d)) s.push(['shield', 'على الضمان']);
+  if (/(بدون|بلا|خالي\S*\s*من)\s*(اي\s*|أي\s*)?(ال)?حوادث|no accident|accident free/i.test(d) && !/حادث/.test(d)) s.push(['check', 'بدون حوادث']);
+  if (/صبغ\S*\s*(ال)?وكال/.test(d) && !/ما\s*عدا|باستثناء|عدا\s|(إلا|الا)\s|معاد|مصبوغ|رش\s/.test(d)) s.push(['drop', 'صبغ وكالة']);
+  if (/فل\s*[أا]وبش[نه]|full\s*option/i.test(d)) s.push(['star', 'فل أوبشن']);
+  if (D.fuel && D.fuel !== 'بنزين') s.push(['fuel', D.fuel]);
+  if (D.city) s.push(['pin', D.city]);
+  if (D.trans) s.push(['gear', D.trans === 'عادي' ? 'قير عادي' : D.trans]);
+  if (D.body_type) s.push(['car', D.body_type.replace(/\s*\(.*\)/, '')]);
+  if (D.fuel === 'بنزين') s.push(['fuel', 'بنزين']);
+  return s.slice(0, 6);
+}
+const ICON = {
+  km: 'M4.5 18a9 9 0 1 1 15 0M12 14l4-5M12 15a1 1 0 1 0 0-2 1 1 0 0 0 0 2',
+  globe: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M3 12h18M12 3c3 3 3.5 6 3.5 9s-.5 6-3.5 9c-3-3-3.5-6-3.5-9S9 6 12 3',
+  shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5',
+  check: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M8 12l3 3 5-6',
+  drop: 'M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11',
+  star: 'M12 3l2.700 5.800 6.300.8-4.600 4.300 1.200 6.300L12 17.100 6.400 20.200l1.200-6.300L3 9.600l6.300-.8z',
+  fuel: 'M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h14M8 7h4v4H8zM15 11h2a2 2 0 0 1 2 2v4a1.500 1.500 0 0 0 3 0V9l-3-3',
+  pin: 'M12 21c5-5.500 7-8.500 7-11a7 7 0 1 0-14 0c0 2.500 2 5.500 7 11M12 12.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5',
+  gear: 'M5 5v14M12 5v14M19 5v7M5 12h14M5 5h.01M12 5h.01M19 5h.01M5 19h.01M12 19h.01',
+};
+function fit(s, max, size, weight) { ctx.save(); ctx.font = `${weight} ${size}px Taj`; const w = ctx.measureText(s).width; ctx.restore(); return w > max ? size * max / w : size; }
+function drawCover(alpha = 1) {
+  ctx.save(); ctx.globalAlpha = alpha; ctx.fillStyle = '#060d24'; ctx.fillRect(0, 0, W, H);
+  // these brokers' first photo is an ad poster (text, phone number); the clean photo comes second
+  const im = (/dealspote|froska/i.test(D._credit) && IMGS[1]) || IMGS[0], L = 50, RT = W - 50;
+  ctx.save(); ctx.filter = 'blur(40px) brightness(.35)'; cover(im, -60, -60, W + 120, H + 120, 1.05); ctx.restore();
+  ctx.fillStyle = 'rgba(6,13,36,.62)'; ctx.fillRect(0, 0, W, H);
+  // name + for-sale tag + year
+  rr(RT - 180, 262, 180, 72, 20); ctx.fillStyle = '#f59e0b'; ctx.fill(); text('للبيع', RT - 90, 301, 48, 900, '#1f1300');
+  if (D.year) { rr(L, 262, 210, 72, 20); ctx.fillStyle = '#1d4ed8'; ctx.fill(); text(String(D.year), L + 105, 302, 56, 900, '#fff'); }
+  const tr = trim();
+  if (tr) text(tr, W / 2 + 15, 302, fit(tr, 440, 56, 700), 700, '#fcd34d');
+  text(D._title, W / 2, 432, fit(D._title, RT - L - 30, 138, 900), 900, '#fff');
+  // photo, no text on it
+  ctx.save(); ctx.beginPath(); ctx.rect(0, 530, W, 690); ctx.clip(); 
+  // @souq_7r prints its caption on the lower part of the first photo: show the upper part
+  const over = Math.max(0, im.height * Math.max(W / im.width, 690 / im.height) - 690);
+  cover(im, 0, 530, W, 690, 1, 0, /souq_7r/i.test(D._credit) ? over * .25 : 0); ctx.restore();
+  ctx.fillStyle = '#f59e0b'; ctx.fillRect(0, 524, W, 6); ctx.fillRect(0, 1220, W, 6);
+  // spec tiles, right to left, 3 per row
+  const sp = coverSpecs(), n = sp.length, gap = 16, th = 96;
+  const rows = n > 3 ? [sp.slice(0, n === 4 ? 2 : 3), sp.slice(n === 4 ? 2 : 3)] : [sp];
+  rows.filter(r => r.length).forEach((row, ri) => {
+    const w = (RT - L - gap * (row.length - 1)) / row.length, y = 1246 + ri * (th + gap) + (rows.length === 1 ? 50 : 0);
+    row.forEach(([ic, label], i) => {
+      const x = RT - w - i * (w + gap);
+      rr(x, y, w, th, 20); ctx.fillStyle = 'rgba(255,255,255,.13)'; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(255,255,255,.28)'; ctx.stroke();
+      ctx.save(); ctx.translate(x + w - 66, y + 24); ctx.scale(2, 2); ctx.strokeStyle = '#fbbf24'; ctx.lineWidth = 1.9; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+      if (ic === 'car') { ctx.stroke(CAR); ctx.beginPath(); ctx.arc(7, 17, 2, 0, 7); ctx.stroke(); ctx.beginPath(); ctx.arc(17, 17, 2, 0, 7); ctx.stroke(); } else ctx.stroke(new Path2D(ICON[ic]));
+      ctx.restore();
+      text(label, x + (w - 72) / 2 + 4, y + th / 2 + 4, fit(label, w - 94, 46, 700), 700, '#fff');
+    });
+  });
+  // price
+  const pr = D.price ? fmt(D.price) + ' درهم' : 'السعر عند التواصل';
+  rr(L, 1472, RT - L, 110, 26); ctx.fillStyle = '#f59e0b'; ctx.fill();
+  text(pr, W / 2, 1532, D.price ? 88 : 64, 900, '#1f1300');
+  logo(235, 1634, .68);
+  ctx.restore();
+}
+
 function draw(t) {
+  if (t < COVER_T) { drawCover(); return; }
+  drawMain(t);
+  if (t < COVER_T + .35) drawCover(1 - p(t, COVER_T, COVER_T + .35));
+}
+
+function drawMain(t) {
   ctx.save(); ctx.clearRect(0, 0, W, H); ctx.fillStyle = '#060d24'; ctx.fillRect(0, 0, W, H);
   // photos with blurred background + full photo in frame
   for (const [i, s] of slots().entries()) {
@@ -132,7 +222,7 @@ function draw(t) {
   // spec pills
   let x = W - 150, y = 575;
   specs().forEach((s, i) => {
-    const a0 = 1.2 + i * .35, a = E.out(p(t, a0, a0 + .4)) * (1 - p(t, 9.3, 9.6));
+    const a0 = COVER_T + .3 + i * .3, a = E.out(p(t, a0, a0 + .4)) * (1 - p(t, 9.3, 9.6));
     ctx.save(); ctx.font = '700 46px Taj'; const w = ctx.measureText(s).width + 84; ctx.restore();
     if (x - w < 150) { x = W - 150; y += 96; }
     pill(s, x, y, a, (1 - E.out(p(t, a0, a0 + .4))) * 40); x -= w + 18;
@@ -257,7 +347,7 @@ go.onclick = window.makeReel;
 
 loadAll().then(() => {
   R.state = 'ready'; say('جاهز — ' + D._title + ' · ' + IMGS.length + ' صور'); go.disabled = false;
-  const pv = qs.get('t'); draw(pv ? +pv : 1.5);
+  const pv = qs.get('t'); draw(pv ? +pv : 0);
   if (qs.get('auto') === '1') window.makeReel();
 }).catch(e => { R.state = 'error'; R.error = String(e); say('خطأ: ' + e.message); });
 </script>

@@ -329,6 +329,12 @@ Two scheduled tasks (owner's schedule, lighter since 2026-10-25 to save usage):
   Tajawal (OFL) in the same folder. With an admin session it uploads to the
   public Storage bucket `reels` (`reels-bucket.sql`; `car-images` only
   accepts images). `window.makeReel()` / `window.__reel` for automation.
+  **Cover (owner, 2027-01-02):** the first 1.5 s (`COVER_T`, `drawCover`) is a
+  still poster: name, trim, year, photo, up to 6 spec tiles, price; every post
+  uses it as its cover (`videoCoverMilliseconds: 500`). Keep it inside the
+  middle 3:4 (profile grids crop to it). Claims like «بدون حوادث» only come
+  from the seller's text. Reels older than `COVER_SINCE` (make-reels.mjs) are
+  made again; the social task posts only reels newer than that.
 - **Reels without Chrome (since 2026-10-30):** GitHub Actions workflow
   `.github/workflows/reels.yml` (every 3 h, free for this public repo) runs
   `scripts/make-reels.mjs`: headless Chrome opens the live reel page with
