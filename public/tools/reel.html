@@ -133,7 +133,8 @@ function coverSpecs() {
   if (D.trans) s.push(['gear', D.trans === 'عادي' ? 'قير عادي' : D.trans]);
   if (D.body_type) s.push(['car', D.body_type.replace(/\s*\(.*\)/, '')]);
   if (D.fuel === 'بنزين') s.push(['fuel', 'بنزين']);
-  return s.slice(0, 6);
+  const AR = { hybrid: 'هجين', electric: 'كهربائي', diesel: 'ديزل', petrol: 'بنزين', manual: 'قير عادي', automatic: 'أوتوماتيك', suv: 'دفع رباعي', hatchback: 'هاتشباك', sedan: 'سيدان', coupe: 'كوبيه', gcc: 'خليجي' };
+  return s.slice(0, 6).map(([i, l]) => [i, AR[String(l).trim().toLowerCase()] || l]);
 }
 const ICON = {
   km: 'M4.5 18a9 9 0 1 1 15 0M12 14l4-5M12 15a1 1 0 1 0 0-2 1 1 0 0 0 0 2',
@@ -163,7 +164,7 @@ function drawCover(alpha = 1) {
   ctx.save(); ctx.beginPath(); ctx.rect(0, 530, W, 690); ctx.clip(); 
   // @souq_7r prints its caption on the lower part of the first photo: show the upper part
   const over = Math.max(0, im.height * Math.max(W / im.width, 690 / im.height) - 690);
-  cover(im, 0, 530, W, 690, 1, 0, /souq_7r/i.test(D._credit) ? over * .25 : 0); ctx.restore();
+  cover(im, 0, 530, W, 690, 1, 0, /souq_7r/i.test(D._credit) ? over * .12 : 0); ctx.restore();
   ctx.fillStyle = '#f59e0b'; ctx.fillRect(0, 524, W, 6); ctx.fillRect(0, 1220, W, 6);
   // spec tiles, right to left, 3 per row
   const sp = coverSpecs(), n = sp.length, gap = 16, th = 96;

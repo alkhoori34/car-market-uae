@@ -15,7 +15,7 @@ const ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZ
 const FN = `${SB}/functions/v1/reel-upload`;
 const SITE = process.env.SITE || 'https://carsuae.net';
 const MAX = Number(process.env.MAX || 12);
-// reels made before this have no cover frame (car name + specs): make them again
+// reels made before this have no cover frame (car name + specs, drawCover in reel.html): make them again
 const COVER_SINCE = '2027-01-02T15:24:00Z';
 const MUSIC = 'public/media/reel/music.m4a';
 
